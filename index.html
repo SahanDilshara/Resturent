@@ -3,17 +3,17 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>J'Fans Family Restaurant | Maharagama - Delicious Dining & Family Moments</title>
-    <meta name="description" content="Welcome to J'Fans Family Restaurant in Maharagama. Enjoy authentic Sri Lankan delicacies, sizzling Chinese woks, mouth-watering Western grills, and memorable family dining.">
-
+    <title>J'Fans Family Restaurant | Authentic Flavors & Family Dining in Maharagama</title>
+    <meta name="description" content="Welcome to J'Fans Family Restaurant in Maharagama. Enjoy authentic Sri Lankan cuisine, sizzling Chinese, BBQ grills, and mouthwatering family platters.">
+    
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&display=swap" rel="stylesheet">
-
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800;900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,400;1,600&display=swap" rel="stylesheet">
+    
     <!-- Font Awesome Icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-
+    
     <!-- Tailwind CSS CDN -->
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
@@ -23,1151 +23,1072 @@
                 extend: {
                     colors: {
                         brand: {
-                            gold: '#E5A638',
-                            goldHover: '#CF9127',
-                            dark: '#111317',
-                            card: '#1A1D24',
-                            accent: '#FF5722',
-                            lightBg: '#F9FAFB'
+                            gold: '#F59E0B',
+                            amber: '#D97706',
+                            dark: '#0F172A',
+                            darker: '#0B0F19',
+                            card: '#1E293B',
+                            red: '#E11D48',
+                            emerald: '#10B981',
                         }
                     },
                     fontFamily: {
-                        sans: ['Outfit', 'sans-serif'],
-                        serif: ['"Playfair Display"', 'serif']
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                        serif: ['"Playfair Display"', 'serif'],
+                        display: ['"Cinzel"', 'serif'],
                     }
                 }
             }
         }
     </script>
     <style>
-        .glass-header {
-            background: rgba(17, 19, 23, 0.85);
-            backdrop-filter: blur(12px);
-            -webkit-backdrop-filter: blur(12px);
-        }
-        .hero-gradient {
-            background: linear-gradient(180deg, rgba(17, 19, 23, 0.65) 0%, rgba(17, 19, 23, 0.95) 100%);
-        }
         .gold-gradient-text {
-            background: linear-gradient(135deg, #FDE68A 0%, #E5A638 50%, #B45309 100%);
+            background: linear-gradient(135deg, #FBBF24 0%, #F59E0B 50%, #D97706 100%);
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
         }
+        .hero-pattern {
+            background: linear-gradient(180deg, rgba(11, 15, 25, 0.82) 0%, rgba(15, 23, 42, 0.94) 100%), url('https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&w=2070&auto=format&fit=crop');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+        .subtle-glass {
+            background: rgba(30, 41, 59, 0.7);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(245, 158, 11, 0.15);
+        }
+        .glow-hover:hover {
+            box-shadow: 0 0 25px rgba(245, 158, 11, 0.25);
+        }
     </style>
 </head>
-<body class="bg-stone-950 text-stone-100 font-sans antialiased selection:bg-amber-500 selection:text-black">
+<body class="bg-brand-darker text-slate-200 font-sans antialiased selection:bg-brand-gold selection:text-brand-dark">
 
-    <!-- 1. Top Announcement Bar -->
-    <div class="bg-amber-500 text-stone-950 text-xs md:text-sm font-semibold py-2 px-4">
-        <div class="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-2">
-            <div class="flex items-center gap-4">
-                <span><i class="fa-solid fa-location-dot mr-1"></i> High Level Road, Maharagama</span>
-                <span class="hidden md:inline">|</span>
-                <span class="hidden md:inline"><i class="fa-regular fa-clock mr-1"></i> Open Daily: 10:30 AM – 11:00 PM</span>
+    <!-- Top Announcement Bar -->
+    <div class="bg-gradient-to-r from-amber-900 via-amber-700 to-amber-900 text-amber-100 text-xs sm:text-sm py-2 px-4 border-b border-amber-600/40">
+        <div class="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-2 text-center sm:text-left">
+            <div class="flex items-center space-x-2">
+                <span class="inline-block bg-amber-500 text-slate-900 text-[10px] font-extrabold uppercase px-2 py-0.5 rounded-full animate-pulse">Now Open</span>
+                <span>✨ Maharagama's Favorite Family Dining | Dine-In, Takeaway & Delivery</span>
             </div>
-            <div class="flex items-center gap-5">
-                <a href="tel:0767233595" class="hover:underline flex items-center gap-1 font-bold">
-                    <i class="fa-solid fa-phone"></i> 076 723 3595
+            <div class="flex items-center space-x-4">
+                <a href="tel:0740977982" class="hover:text-white transition flex items-center gap-1 font-semibold">
+                    <i class="fa-solid fa-phone text-xs"></i> 074 097 7982
                 </a>
-                <span>|</span>
-                <a href="mailto:resturent@Sd.lk" class="hover:underline flex items-center gap-1">
-                    <i class="fa-solid fa-envelope"></i> resturent@Sd.lk
+                <span class="text-amber-400">|</span>
+                <a href="tel:0740977982" class="hover:text-white transition flex items-center gap-1 font-semibold">
+                    <i class="fa-solid fa-mobile-screen text-xs"></i> 074 097 7982
                 </a>
+                <span class="text-amber-400 hidden md:inline">|</span>
+                <span class="hidden md:inline"><i class="fa-regular fa-clock text-xs"></i> Daily 10:30 AM - 11:00 PM</span>
             </div>
         </div>
     </div>
 
-    <!-- 2. Main Navigation Header -->
-    <header class="sticky top-0 z-50 glass-header border-b border-stone-800 transition-all duration-300">
-        <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
-            <!-- Brand Logo -->
-            <a href="#" class="flex items-center gap-3 group">
-                <div class="w-12 h-12 rounded-full bg-gradient-to-tr from-amber-600 via-amber-500 to-yellow-300 flex items-center justify-center text-stone-950 shadow-lg shadow-amber-500/20 group-hover:scale-105 transition">
-                    <i class="fa-solid fa-utensils text-xl"></i>
+    <!-- Main Navigation Bar -->
+    <header class="sticky top-0 z-50 bg-brand-darker/95 backdrop-blur-md border-b border-slate-800 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logo & Brand Name -->
+                <a href="#" class="flex items-center gap-3 group">
+                    <div class="w-12 h-12 rounded-full bg-gradient-to-tr from-brand-amber to-brand-gold p-0.5 shadow-lg group-hover:scale-105 transition-transform duration-300">
+                        <div class="w-full h-full bg-brand-darker rounded-full flex items-center justify-center">
+                            <i class="fa-solid fa-utensils text-brand-gold text-xl"></i>
+                        </div>
+                    </div>
+                    <div>
+                        <span class="font-display text-xl sm:text-2xl font-bold tracking-wider text-white group-hover:text-brand-gold transition duration-200 block">J'FANS</span>
+                        <span class="text-[10px] tracking-widest text-brand-gold font-medium uppercase block -mt-1">Family Restaurant</span>
+                    </div>
+                </a>
+
+                <!-- Desktop Menu Links -->
+                <nav class="hidden lg:flex items-center space-x-7 text-sm font-medium">
+                    <a href="#home" class="text-brand-gold hover:text-white transition">Home</a>
+                    <a href="#about" class="text-slate-300 hover:text-brand-gold transition">About Us</a>
+                    <a href="#menu" class="text-slate-300 hover:text-brand-gold transition">Our Menu</a>
+                    <a href="#specials" class="text-slate-300 hover:text-brand-gold transition">Chef Specials</a>
+                    <a href="#reservation" class="text-slate-300 hover:text-brand-gold transition">Reservations</a>
+                    <a href="#gallery" class="text-slate-300 hover:text-brand-gold transition">Gallery</a>
+                    <a href="#reviews" class="text-slate-300 hover:text-brand-gold transition">Reviews</a>
+                    <a href="#contact" class="text-slate-300 hover:text-brand-gold transition">Contact</a>
+                </nav>
+
+                <!-- Header CTA Action Buttons -->
+                <div class="hidden sm:flex items-center gap-3">
+                    <a href="https://wa.me/94740977982?text=Hello%20J'Fans%20Family%20Restaurant,%20I%20would%20like%20to%20place%20an%20order/reserve%20a%20table." target="_blank" class="bg-emerald-600 hover:bg-emerald-500 text-white px-4 py-2.5 rounded-full text-xs font-bold tracking-wide flex items-center gap-2 shadow-md hover:shadow-emerald-600/30 transition transform hover:-translate-y-0.5">
+                        <i class="fa-brands fa-whatsapp text-base"></i> WhatsApp Order
+                    </a>
+                    <a href="#reservation" class="bg-gradient-to-r from-brand-amber to-brand-gold hover:from-amber-600 hover:to-amber-500 text-slate-950 px-5 py-2.5 rounded-full text-xs font-bold uppercase tracking-wider shadow-lg hover:shadow-brand-gold/30 transition transform hover:-translate-y-0.5">
+                        Book Table
+                    </a>
                 </div>
-                <div>
-                    <span class="font-serif text-2xl font-bold tracking-tight text-white block">
-                        J'Fans <span class="text-amber-400">Family</span>
-                    </span>
-                    <span class="text-[10px] tracking-widest text-stone-400 uppercase font-semibold block -mt-1">
-                        Restaurant • Maharagama
-                    </span>
-                </div>
-            </a>
 
-            <!-- Desktop Menu Links -->
-            <div class="hidden lg:flex items-center gap-8 text-sm font-medium text-stone-300">
-                <a href="#home" class="hover:text-amber-400 transition text-amber-400">Home</a>
-                <a href="#about" class="hover:text-amber-400 transition">Our Story</a>
-                <a href="#menu" class="hover:text-amber-400 transition">Signature Menu</a>
-                <a href="#experience" class="hover:text-amber-400 transition">Family Dining</a>
-                <a href="#offers" class="hover:text-amber-400 transition">Special Deals</a>
-                <a href="#gallery" class="hover:text-amber-400 transition">Gallery</a>
-                <a href="#reviews" class="hover:text-amber-400 transition">Reviews</a>
-                <a href="#contact" class="hover:text-amber-400 transition">Contact</a>
+                <!-- Mobile Hamburger Button -->
+                <button id="mobile-menu-btn" class="lg:hidden text-slate-300 hover:text-brand-gold focus:outline-none p-2 rounded-lg" aria-label="Toggle menu">
+                    <i class="fa-solid fa-bars-staggered text-2xl" id="menu-icon"></i>
+                </button>
             </div>
+        </div>
 
-            <!-- CTA Actions -->
-            <div class="hidden sm:flex items-center gap-3">
-                <a href="https://wa.me/94767233595?text=Hello%20J'Fans%20Family%20Restaurant,%20I%20would%20like%20to%20place%20an%20order/reserve%20a%20table." target="_blank" class="px-4 py-2.5 rounded-full text-xs md:text-sm font-semibold bg-stone-800 hover:bg-stone-700 text-stone-200 border border-stone-700 transition flex items-center gap-2">
-                    <i class="fa-brands fa-whatsapp text-emerald-400 text-base"></i> WhatsApp
+        <!-- Mobile Dropdown Menu -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-brand-dark border-b border-slate-800 px-6 py-5 space-y-4">
+            <a href="#home" class="mobile-link block text-brand-gold font-medium py-1">Home</a>
+            <a href="#about" class="mobile-link block text-slate-300 hover:text-brand-gold font-medium py-1">About Us</a>
+            <a href="#menu" class="mobile-link block text-slate-300 hover:text-brand-gold font-medium py-1">Our Menu</a>
+            <a href="#specials" class="mobile-link block text-slate-300 hover:text-brand-gold font-medium py-1">Chef Specials</a>
+            <a href="#reservation" class="mobile-link block text-slate-300 hover:text-brand-gold font-medium py-1">Reservations</a>
+            <a href="#gallery" class="mobile-link block text-slate-300 hover:text-brand-gold font-medium py-1">Gallery</a>
+            <a href="#reviews" class="mobile-link block text-slate-300 hover:text-brand-gold font-medium py-1">Reviews</a>
+            <a href="#contact" class="mobile-link block text-slate-300 hover:text-brand-gold font-medium py-1">Contact</a>
+            
+            <div class="pt-4 border-t border-slate-700/60 flex flex-col gap-3">
+                <a href="https://wa.me/94740977982?text=Hello%20J'Fans%20Family%20Restaurant,%20I%20would%20like%20to%20order" target="_blank" class="w-full text-center bg-emerald-600 hover:bg-emerald-500 text-white py-2.5 rounded-lg text-sm font-semibold flex items-center justify-center gap-2">
+                    <i class="fa-brands fa-whatsapp text-lg"></i> WhatsApp Direct
                 </a>
-                <a href="#reservation" class="px-5 py-2.5 rounded-full text-xs md:text-sm font-bold bg-gradient-to-r from-amber-500 to-amber-600 hover:from-amber-400 hover:to-amber-500 text-stone-950 shadow-lg shadow-amber-500/25 transition transform hover:-translate-y-0.5 flex items-center gap-2">
-                    <i class="fa-regular fa-calendar-check"></i> Book Table
-                </a>
-            </div>
-
-            <!-- Mobile Hamburger Button -->
-            <button id="mobileMenuBtn" aria-label="Open Navigation Menu" class="lg:hidden text-stone-300 hover:text-white p-2 text-2xl focus:outline-none">
-                <i class="fa-solid fa-bars"></i>
-            </button>
-        </nav>
-
-        <!-- Mobile Dropdown Navigation -->
-        <div id="mobileMenu" class="hidden lg:hidden bg-stone-900/98 border-b border-stone-800 px-6 py-6 space-y-4">
-            <a href="#home" class="block text-amber-400 font-semibold py-1 mobile-link">Home</a>
-            <a href="#about" class="block text-stone-300 hover:text-amber-400 font-medium py-1 mobile-link">Our Story</a>
-            <a href="#menu" class="block text-stone-300 hover:text-amber-400 font-medium py-1 mobile-link">Signature Menu</a>
-            <a href="#experience" class="block text-stone-300 hover:text-amber-400 font-medium py-1 mobile-link">Family Dining Experience</a>
-            <a href="#offers" class="block text-stone-300 hover:text-amber-400 font-medium py-1 mobile-link">Special Deals & Offers</a>
-            <a href="#gallery" class="block text-stone-300 hover:text-amber-400 font-medium py-1 mobile-link">Photo Gallery</a>
-            <a href="#reviews" class="block text-stone-300 hover:text-amber-400 font-medium py-1 mobile-link">Customer Reviews</a>
-            <a href="#contact" class="block text-stone-300 hover:text-amber-400 font-medium py-1 mobile-link">Location & Contact</a>
-            <div class="pt-4 border-t border-stone-800 flex flex-col gap-3">
-                <a href="tel:0767233595" class="w-full text-center py-2.5 rounded-lg bg-stone-800 text-white font-medium text-sm flex items-center justify-center gap-2">
-                    <i class="fa-solid fa-phone text-amber-400"></i> Call: 076 723 3595
-                </a>
-                <a href="#reservation" class="w-full text-center py-2.5 rounded-lg bg-amber-500 text-stone-950 font-bold text-sm mobile-link">
-                    Reserve a Table Now
+                <a href="#reservation" class="w-full text-center bg-brand-gold hover:bg-amber-400 text-slate-950 py-2.5 rounded-lg text-sm font-bold uppercase tracking-wider">
+                    Reserve a Table
                 </a>
             </div>
         </div>
     </header>
 
-    <!-- 3. Hero Section -->
-    <section id="home" class="relative min-h-[90vh] flex items-center justify-center overflow-hidden">
-        <!-- Background Image with Overlay -->
-        <div class="absolute inset-0 z-0">
-            <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1920&q=80" alt="J'Fans Family Restaurant Maharagama Ambiance" class="w-full h-full object-cover">
-            <div class="absolute inset-0 hero-gradient"></div>
-        </div>
-
-        <div class="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-20 text-center">
+    <!-- Hero Section -->
+    <section id="home" class="relative min-h-[90vh] flex items-center justify-center hero-pattern px-4 sm:px-6 lg:px-8 py-20 overflow-hidden">
+        <div class="max-w-5xl mx-auto text-center relative z-10 space-y-8">
             <!-- Badge -->
-            <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-amber-500/10 border border-amber-500/30 text-amber-400 text-xs md:text-sm font-semibold tracking-wide uppercase mb-6 backdrop-blur-md">
-                <i class="fa-solid fa-award text-amber-400"></i> Maharagama's Premier Family Dining Destination
+            <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full subtle-glass border border-brand-gold/30 text-brand-gold text-xs sm:text-sm font-medium tracking-wide uppercase">
+                <span class="w-2 h-2 rounded-full bg-brand-gold animate-ping"></span>
+                <span>The Culinary Pride of Maharagama</span>
             </div>
 
             <!-- Main Heading -->
-            <h1 class="font-serif text-4xl sm:text-6xl lg:text-7xl font-bold tracking-tight text-white leading-tight mb-6">
-                Where Family Gathers & <br class="hidden sm:inline">
-                <span class="gold-gradient-text">Great Taste Comes Alive</span>
+            <h1 class="text-4xl sm:text-6xl lg:text-7xl font-serif font-extrabold text-white leading-tight tracking-tight">
+                Authentic Taste, <br class="hidden sm:inline" />
+                <span class="gold-gradient-text italic font-serif">Unforgettable Moments</span>
             </h1>
 
             <!-- Subtitle -->
-            <p class="text-stone-300 text-base sm:text-xl max-w-3xl mx-auto font-light leading-relaxed mb-10">
-                Experience authentic Sri Lankan spices, sizzling Chinese wok specialties, rich Western grills, and hearty family platters crafted with passion right here in Maharagama.
+            <p class="text-base sm:text-xl text-slate-300 max-w-3xl mx-auto leading-relaxed font-light">
+                Welcome to <strong class="text-brand-gold font-semibold">J'Fans Family Restaurant</strong> in Maharagama. Step into an inviting ambiance where rich traditional recipes meet sizzling modern delicacies, prepared with fresh ingredients and heartfelt hospitality.
             </p>
 
-            <!-- Action Buttons -->
-            <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
-                <a href="#menu" class="w-full sm:w-auto px-8 py-4 rounded-full bg-amber-500 hover:bg-amber-400 text-stone-950 font-bold text-base shadow-xl shadow-amber-500/30 transition transform hover:-translate-y-1 flex items-center justify-center gap-3">
-                    <i class="fa-solid fa-book-open"></i> Explore Our Menu
+            <!-- Dual CTAs -->
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-4 pt-4">
+                <a href="#menu" class="w-full sm:w-auto bg-gradient-to-r from-brand-amber to-brand-gold hover:from-amber-600 hover:to-amber-500 text-slate-950 font-bold px-8 py-4 rounded-full text-sm uppercase tracking-wider shadow-xl hover:shadow-brand-gold/30 transition transform hover:-translate-y-1 flex items-center justify-center gap-3">
+                    <i class="fa-solid fa-book-open"></i> Explore Delicious Menu
                 </a>
-                <a href="#reservation" class="w-full sm:w-auto px-8 py-4 rounded-full bg-stone-900/80 hover:bg-stone-800 text-white font-semibold text-base border border-stone-700 hover:border-amber-500/50 backdrop-blur-md transition flex items-center justify-center gap-3">
-                    <i class="fa-solid fa-chair"></i> Reserve a Table
-                </a>
-                <a href="tel:0767233595" class="w-full sm:w-auto px-6 py-4 rounded-full bg-emerald-600/90 hover:bg-emerald-500 text-white font-semibold text-base shadow-lg shadow-emerald-900/30 transition flex items-center justify-center gap-2">
-                    <i class="fa-solid fa-phone"></i> Quick Order
+                <a href="#reservation" class="w-full sm:w-auto subtle-glass hover:bg-slate-800/80 text-white font-semibold px-8 py-4 rounded-full text-sm tracking-wider border border-slate-600 hover:border-brand-gold transition transform hover:-translate-y-1 flex items-center justify-center gap-3">
+                    <i class="fa-solid fa-calendar-check text-brand-gold"></i> Book A Family Table
                 </a>
             </div>
 
-            <!-- Key Feature Badges Grid -->
-            <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 mt-16 pt-10 border-t border-stone-800/80 text-left">
-                <div class="flex items-center gap-3.5 bg-stone-900/50 border border-stone-800/80 p-3.5 rounded-xl backdrop-blur-sm">
-                    <div class="w-10 h-10 rounded-lg bg-amber-500/20 text-amber-400 flex items-center justify-center flex-shrink-0 text-lg">
-                        <i class="fa-solid fa-users"></i>
-                    </div>
-                    <div>
-                        <h4 class="text-xs sm:text-sm font-bold text-white">Family Friendly</h4>
-                        <p class="text-[11px] text-stone-400">Cozy & Spacious AC Halls</p>
-                    </div>
+            <!-- Trust Badges Row -->
+            <div class="pt-10 grid grid-cols-2 md:grid-cols-4 gap-4 max-w-4xl mx-auto border-t border-slate-700/50">
+                <div class="subtle-glass p-3.5 rounded-xl text-center">
+                    <i class="fa-solid fa-star text-brand-gold text-lg mb-1"></i>
+                    <p class="text-white font-bold text-base">4.9 / 5.0</p>
+                    <p class="text-slate-400 text-xs">Customer Satisfaction</p>
                 </div>
-                <div class="flex items-center gap-3.5 bg-stone-900/50 border border-stone-800/80 p-3.5 rounded-xl backdrop-blur-sm">
-                    <div class="w-10 h-10 rounded-lg bg-amber-500/20 text-amber-400 flex items-center justify-center flex-shrink-0 text-lg">
-                        <i class="fa-solid fa-fire-burner"></i>
-                    </div>
-                    <div>
-                        <h4 class="text-xs sm:text-sm font-bold text-white">Authentic Flavors</h4>
-                        <p class="text-[11px] text-stone-400">Fresh local & fusion recipes</p>
-                    </div>
+                <div class="subtle-glass p-3.5 rounded-xl text-center">
+                    <i class="fa-solid fa-bowl-food text-brand-gold text-lg mb-1"></i>
+                    <p class="text-white font-bold text-base">100% Fresh</p>
+                    <p class="text-slate-400 text-xs">Quality Ingredients</p>
                 </div>
-                <div class="flex items-center gap-3.5 bg-stone-900/50 border border-stone-800/80 p-3.5 rounded-xl backdrop-blur-sm">
-                    <div class="w-10 h-10 rounded-lg bg-amber-500/20 text-amber-400 flex items-center justify-center flex-shrink-0 text-lg">
-                        <i class="fa-solid fa-cake-candles"></i>
-                    </div>
-                    <div>
-                        <h4 class="text-xs sm:text-sm font-bold text-white">Private Events</h4>
-                        <p class="text-[11px] text-stone-400">Birthdays & Gatherings</p>
-                    </div>
+                <div class="subtle-glass p-3.5 rounded-xl text-center">
+                    <i class="fa-solid fa-users text-brand-gold text-lg mb-1"></i>
+                    <p class="text-white font-bold text-base">Family Cozy</p>
+                    <p class="text-slate-400 text-xs">Spacious & Welcoming</p>
                 </div>
-                <div class="flex items-center gap-3.5 bg-stone-900/50 border border-stone-800/80 p-3.5 rounded-xl backdrop-blur-sm">
-                    <div class="w-10 h-10 rounded-lg bg-amber-500/20 text-amber-400 flex items-center justify-center flex-shrink-0 text-lg">
-                        <i class="fa-solid fa-motorcycle"></i>
-                    </div>
-                    <div>
-                        <h4 class="text-xs sm:text-sm font-bold text-white">Fast Takeaway</h4>
-                        <p class="text-[11px] text-stone-400">Hot & fresh delivery</p>
-                    </div>
+                <div class="subtle-glass p-3.5 rounded-xl text-center">
+                    <i class="fa-solid fa-motorcycle text-brand-gold text-lg mb-1"></i>
+                    <p class="text-white font-bold text-base">Fast Delivery</p>
+                    <p class="text-slate-400 text-xs">Maharagama & Suburbs</p>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- 4. Our Story / About Section -->
-    <section id="about" class="py-24 bg-stone-900 relative">
+    <!-- Quick Features & Highlights -->
+    <section class="py-16 bg-brand-dark border-y border-slate-800">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center">
-                <!-- Left: Image Showcase -->
-                <div class="relative">
-                    <div class="relative z-10 rounded-3xl overflow-hidden shadow-2xl border border-stone-800">
-                        <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=1000&q=80" alt="J'Fans Family Dining" class="w-full h-[450px] object-cover hover:scale-105 transition duration-500">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-brand-card/70 border border-slate-800 p-8 rounded-2xl hover:border-brand-gold/40 transition duration-300 group">
+                    <div class="w-14 h-14 rounded-2xl bg-amber-500/10 border border-amber-500/20 flex items-center justify-center mb-6 group-hover:bg-brand-gold group-hover:text-slate-950 text-brand-gold transition duration-300">
+                        <i class="fa-solid fa-fire-burner text-2xl"></i>
                     </div>
-                    <!-- Overlapping Feature Card -->
-                    <div class="absolute -bottom-8 -right-4 sm:-right-8 z-20 bg-stone-950/95 border border-amber-500/30 p-6 rounded-2xl shadow-2xl max-w-xs backdrop-blur-md">
-                        <div class="flex items-center gap-4">
-                            <div class="w-12 h-12 rounded-full bg-amber-500 flex items-center justify-center text-stone-950 text-xl font-bold">
-                                100%
-                            </div>
-                            <div>
-                                <h4 class="text-white font-bold text-sm">Fresh Ingredients</h4>
-                                <p class="text-xs text-stone-400">Daily sourced fresh spices & premium meats</p>
-                            </div>
-                        </div>
+                    <h3 class="text-xl font-bold text-white mb-2 group-hover:text-brand-gold transition">Diverse Multi-Cuisine</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed">From spicy Sri Lankan Kottu and fragrant Biryani to sizzling Chinese Fried Rice and live BBQ grills, we cater to every palate.</p>
+                </div>
+
+                <div class="bg-brand-card/70 border border-slate-800 p-8 rounded-2xl hover:border-brand-gold/40 transition duration-300 group">
+                    <div class="w-14 h-14 rounded-2xl bg-amber-500/10 border border-amber-500/20 flex items-center justify-center mb-6 group-hover:bg-brand-gold group-hover:text-slate-950 text-brand-gold transition duration-300">
+                        <i class="fa-solid fa-champagne-glasses text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-2 group-hover:text-brand-gold transition">Family Celebrations & Events</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed">Celebrate birthdays, family get-togethers, and corporate dinners with customized food platters and dedicated seating.</p>
+                </div>
+
+                <div class="bg-brand-card/70 border border-slate-800 p-8 rounded-2xl hover:border-brand-gold/40 transition duration-300 group">
+                    <div class="w-14 h-14 rounded-2xl bg-amber-500/10 border border-amber-500/20 flex items-center justify-center mb-6 group-hover:bg-brand-gold group-hover:text-slate-950 text-brand-gold transition duration-300">
+                        <i class="fa-solid fa-clock-rotate-left text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-2 group-hover:text-brand-gold transition">Quick Dine-in & Takeaway</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed">Enjoy prompt table service or place a quick WhatsApp / Call takeaway order to grab hot, fresh meals on your way home.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section id="about" class="py-24 bg-brand-darker relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <!-- Left: Image Collage -->
+                <div class="relative">
+                    <div class="relative z-10 rounded-3xl overflow-hidden shadow-2xl border border-slate-800 glow-hover transition">
+                        <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?q=80&w=1074&auto=format&fit=crop" alt="J'Fans Family Restaurant Dining Hall" class="w-full h-[450px] object-cover hover:scale-105 transition duration-500">
+                    </div>
+                    <div class="absolute -bottom-8 -right-6 w-48 sm:w-64 h-48 sm:h-56 rounded-2xl overflow-hidden border-4 border-brand-dark shadow-2xl z-20 hidden sm:block">
+                        <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?q=80&w=800&auto=format&fit=crop" alt="Delicious Food Platter" class="w-full h-full object-cover">
                     </div>
                 </div>
 
-                <!-- Right: Content -->
+                <!-- Right: Content & Story -->
                 <div class="space-y-6">
-                    <div class="inline-flex items-center gap-2 px-3 py-1 rounded-md bg-amber-500/10 text-amber-400 text-xs font-semibold uppercase tracking-wider">
-                        <i class="fa-solid fa-heart"></i> The J'Fans Story
+                    <div class="inline-block px-3.5 py-1 rounded-full bg-amber-500/10 text-brand-gold border border-brand-gold/30 text-xs font-semibold uppercase tracking-wider">
+                        Our Story & Passion
                     </div>
-                    <h2 class="font-serif text-3xl sm:text-5xl font-bold text-white leading-tight">
-                        Crafting Unforgettable Flavors for the Entire Family
+                    <h2 class="text-3xl sm:text-4xl lg:text-5xl font-serif font-bold text-white leading-tight">
+                        A Warm Gathering Place for <span class="gold-gradient-text">Food Lovers</span>
                     </h2>
-                    <p class="text-stone-300 text-base leading-relaxed">
-                        Established with a dream to bring together families, friends, and food lovers in <strong class="text-amber-400">Maharagama</strong>, <strong class="text-white">J'Fans Family Restaurant</strong> is your home away from home. We take pride in serving genuine comfort food made with heartfelt care.
+                    <p class="text-slate-300 leading-relaxed text-base">
+                        At <strong class="text-white font-semibold">J'Fans Family Restaurant</strong> in Maharagama, food is a shared celebration. Our journey is built on creating a welcoming, cozy dining destination where friends and families gather over generous portions of flavorful dishes.
                     </p>
-                    <p class="text-stone-400 text-sm sm:text-base leading-relaxed">
-                        Whether you are craving the fiery kick of a hot Sri Lankan wok kottu, aromatic Basmati Biryani, Chinese devilled specialties, or sizzling Western family platters, every dish is cooked fresh to order by our kitchen team.
+                    <p class="text-slate-400 text-sm leading-relaxed">
+                        Every single dish on our menu is prepared with passion by experienced chefs who hand-select local spices, fresh seafood, tender meats, and crisp vegetables daily.
                     </p>
 
-                    <!-- Feature Checkpoints -->
+                    <!-- Key Pillars List -->
                     <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
                         <div class="flex items-start gap-3">
-                            <i class="fa-solid fa-circle-check text-amber-400 mt-1 text-base"></i>
+                            <i class="fa-solid fa-circle-check text-brand-gold text-lg mt-1"></i>
                             <div>
-                                <h4 class="text-sm font-semibold text-white">Spacious Air-Conditioned Seating</h4>
-                                <p class="text-xs text-stone-400">Ideal for family lunches & intimate dinners.</p>
+                                <h4 class="text-white font-semibold text-sm">Finest Ingredients</h4>
+                                <p class="text-slate-400 text-xs">Fresh poultry, seafood, and authentic spices.</p>
                             </div>
                         </div>
                         <div class="flex items-start gap-3">
-                            <i class="fa-solid fa-circle-check text-amber-400 mt-1 text-base"></i>
+                            <i class="fa-solid fa-circle-check text-brand-gold text-lg mt-1"></i>
                             <div>
-                                <h4 class="text-sm font-semibold text-white">Generous Family Portions</h4>
-                                <p class="text-xs text-stone-400">Value-packed platters designed to share.</p>
+                                <h4 class="text-white font-semibold text-sm">Hygienic Preparation</h4>
+                                <p class="text-slate-400 text-xs">Clean kitchen standards and safe dining spaces.</p>
                             </div>
                         </div>
                         <div class="flex items-start gap-3">
-                            <i class="fa-solid fa-circle-check text-amber-400 mt-1 text-base"></i>
+                            <i class="fa-solid fa-circle-check text-brand-gold text-lg mt-1"></i>
                             <div>
-                                <h4 class="text-sm font-semibold text-white">Event & Birthday Hosting</h4>
-                                <p class="text-xs text-stone-400">Customized food packages and arrangements.</p>
+                                <h4 class="text-white font-semibold text-sm">Generous Portions</h4>
+                                <p class="text-slate-400 text-xs">Value-packed meals crafted for sharing.</p>
                             </div>
                         </div>
                         <div class="flex items-start gap-3">
-                            <i class="fa-solid fa-circle-check text-amber-400 mt-1 text-base"></i>
+                            <i class="fa-solid fa-circle-check text-brand-gold text-lg mt-1"></i>
                             <div>
-                                <h4 class="text-sm font-semibold text-white">Clean & Hygienic Kitchen</h4>
-                                <p class="text-xs text-stone-400">Strict safety and hygiene standards always.</p>
+                                <h4 class="text-white font-semibold text-sm">Warm Hospitality</h4>
+                                <p class="text-slate-400 text-xs">Friendly staff dedicated to your comfort.</p>
                             </div>
                         </div>
                     </div>
 
                     <div class="pt-4 flex items-center gap-6">
-                        <a href="#menu" class="inline-flex items-center gap-2 text-amber-400 font-bold hover:text-amber-300 transition text-sm">
-                            See Our Full Menu <i class="fa-solid fa-arrow-right"></i>
-                        </a>
-                        <div class="h-4 w-px bg-stone-700"></div>
-                        <a href="tel:0767233595" class="text-xs text-stone-300 hover:text-white flex items-center gap-1.5">
-                            <i class="fa-solid fa-phone text-amber-400"></i> Direct Line: 076 723 3595
-                        </a>
+                        <div>
+                            <p class="text-3xl font-extrabold text-brand-gold font-serif">50+</p>
+                            <p class="text-slate-400 text-xs uppercase tracking-wider">Curated Dishes</p>
+                        </div>
+                        <div class="h-10 w-px bg-slate-800"></div>
+                        <div>
+                            <p class="text-3xl font-extrabold text-brand-gold font-serif">10K+</p>
+                            <p class="text-slate-400 text-xs uppercase tracking-wider">Happy Diners</p>
+                        </div>
+                        <div class="h-10 w-px bg-slate-800"></div>
+                        <div>
+                            <p class="text-3xl font-extrabold text-brand-gold font-serif">100%</p>
+                            <p class="text-slate-400 text-xs uppercase tracking-wider">Family Friendly</p>
+                        </div>
                     </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- 5. Signature Interactive Menu Section -->
-    <section id="menu" class="py-24 bg-stone-950 relative">
+    <!-- Chef's Specials & Featured Combos -->
+    <section id="specials" class="py-20 bg-brand-dark relative border-t border-slate-800">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <!-- Section Header -->
-            <div class="text-center max-w-3xl mx-auto mb-14">
-                <span class="text-amber-400 text-xs uppercase font-bold tracking-widest block mb-2">
-                    Delicious Dishes & Platters
-                </span>
-                <h2 class="font-serif text-3xl sm:text-5xl font-bold text-white mb-4">
-                    Our Signature Menu
+            <div class="text-center max-w-3xl mx-auto space-y-4 mb-14">
+                <div class="inline-block px-3.5 py-1 rounded-full bg-amber-500/10 text-brand-gold border border-brand-gold/30 text-xs font-semibold uppercase tracking-wider">
+                    Signature Flavors
+                </div>
+                <h2 class="text-3xl sm:text-4xl lg:text-5xl font-serif font-bold text-white">
+                    Chef's <span class="gold-gradient-text">Special Creations</span>
                 </h2>
-                <p class="text-stone-400 text-sm sm:text-base">
-                    Carefully prepared with authentic spices, premium meats, and fresh local produce. Filter by category to discover your family's next favorite meal.
+                <p class="text-slate-400 text-sm sm:text-base">
+                    Discover our most-loved signature dishes, designed to satisfy cravings and bring smiles around the table.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Special 1 -->
+                <div class="bg-brand-card rounded-3xl overflow-hidden border border-slate-800 hover:border-brand-gold/50 transition duration-300 flex flex-col group">
+                    <div class="relative h-60 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1544025162-d76694265947?q=80&w=800&auto=format&fit=crop" alt="Grand Family Mixed Grill Platter" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                        <div class="absolute top-4 left-4 bg-brand-amber text-slate-950 text-xs font-extrabold px-3 py-1 rounded-full uppercase tracking-wider">
+                            Best Seller
+                        </div>
+                        <div class="absolute bottom-3 right-3 subtle-glass px-3 py-1 rounded-lg text-white font-bold text-sm">
+                            Rs. 4,850
+                        </div>
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col justify-between space-y-4">
+                        <div>
+                            <div class="flex items-center justify-between mb-2">
+                                <h3 class="text-xl font-bold text-white group-hover:text-brand-gold transition">Grand Family BBQ Platter</h3>
+                                <span class="text-xs text-brand-gold font-medium"><i class="fa-solid fa-user-group mr-1"></i> Serves 4-5</span>
+                            </div>
+                            <p class="text-slate-400 text-sm leading-relaxed">
+                                Sizzling grilled chicken skewers, marinated meats, BBQ sausages, buttery garlic bread, seasoned potato wedges, and homemade chili mayo.
+                            </p>
+                        </div>
+                        <div class="pt-2 border-t border-slate-700/60 flex items-center justify-between">
+                            <span class="text-xs text-slate-400 flex items-center gap-1"><i class="fa-solid fa-pepper-hot text-red-500"></i> Mild / Spicy</span>
+                            <a href="https://wa.me/94740977982?text=Hello%20J'Fans,%20I%20want%20to%20order%20the%20Grand%20Family%20BBQ%20Platter" target="_blank" class="text-xs font-bold text-brand-gold hover:text-white transition flex items-center gap-1.5">
+                                Order Platter <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Special 2 -->
+                <div class="bg-brand-card rounded-3xl overflow-hidden border border-slate-800 hover:border-brand-gold/50 transition duration-300 flex flex-col group">
+                    <div class="relative h-60 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?q=80&w=800&auto=format&fit=crop" alt="J'Fans Royal Biryani Pot" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                        <div class="absolute top-4 left-4 bg-brand-gold text-slate-950 text-xs font-extrabold px-3 py-1 rounded-full uppercase tracking-wider">
+                            Chef's Pride
+                        </div>
+                        <div class="absolute bottom-3 right-3 subtle-glass px-3 py-1 rounded-lg text-white font-bold text-sm">
+                            Rs. 3,600
+                        </div>
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col justify-between space-y-4">
+                        <div>
+                            <div class="flex items-center justify-between mb-2">
+                                <h3 class="text-xl font-bold text-white group-hover:text-brand-gold transition">J'Fans Royal Dum Biryani Pot</h3>
+                                <span class="text-xs text-brand-gold font-medium"><i class="fa-solid fa-user-group mr-1"></i> Serves 3-4</span>
+                            </div>
+                            <p class="text-slate-400 text-sm leading-relaxed">
+                                Fragrant long-grain basmati cooked in clay pot with succulent spiced meat, boiled eggs, Malay pickle, mint raita, and rich gravy.
+                            </p>
+                        </div>
+                        <div class="pt-2 border-t border-slate-700/60 flex items-center justify-between">
+                            <span class="text-xs text-slate-400 flex items-center gap-1"><i class="fa-solid fa-pepper-hot text-red-500"></i> Medium Spice</span>
+                            <a href="https://wa.me/94740977982?text=Hello%20J'Fans,%20I%20want%20to%20order%20the%20J'Fans%20Royal%20Dum%20Biryani%20Pot" target="_blank" class="text-xs font-bold text-brand-gold hover:text-white transition flex items-center gap-1.5">
+                                Order Pot <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Special 3 -->
+                <div class="bg-brand-card rounded-3xl overflow-hidden border border-slate-800 hover:border-brand-gold/50 transition duration-300 flex flex-col group">
+                    <div class="relative h-60 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?q=80&w=800&auto=format&fit=crop" alt="J'Fans Signature Cheese Kottu" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                        <div class="absolute top-4 left-4 bg-red-600 text-white text-xs font-extrabold px-3 py-1 rounded-full uppercase tracking-wider">
+                            Crowd Favorite
+                        </div>
+                        <div class="absolute bottom-3 right-3 subtle-glass px-3 py-1 rounded-lg text-white font-bold text-sm">
+                            Rs. 1,850
+                        </div>
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col justify-between space-y-4">
+                        <div>
+                            <div class="flex items-center justify-between mb-2">
+                                <h3 class="text-xl font-bold text-white group-hover:text-brand-gold transition">Monster Creamy Cheese Kottu</h3>
+                                <span class="text-xs text-brand-gold font-medium"><i class="fa-solid fa-user-group mr-1"></i> Large Portion</span>
+                            </div>
+                            <p class="text-slate-400 text-sm leading-relaxed">
+                                Fresh flaky godamba roti chopped with spicy shredded roast chicken, egg, leeks, topped with a molten cascade of rich mozzarella & cheddar cheese.
+                            </p>
+                        </div>
+                        <div class="pt-2 border-t border-slate-700/60 flex items-center justify-between">
+                            <span class="text-xs text-slate-400 flex items-center gap-1"><i class="fa-solid fa-pepper-hot text-red-500"></i> Extra Sizzling</span>
+                            <a href="https://wa.me/94740977982?text=Hello%20J'Fans,%20I%20want%20to%20order%20the%20Monster%20Creamy%20Cheese%20Kottu" target="_blank" class="text-xs font-bold text-brand-gold hover:text-white transition flex items-center gap-1.5">
+                                Order Kottu <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Comprehensive Digital Menu Section -->
+    <section id="menu" class="py-24 bg-brand-darker relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto space-y-4 mb-12">
+                <div class="inline-block px-3.5 py-1 rounded-full bg-amber-500/10 text-brand-gold border border-brand-gold/30 text-xs font-semibold uppercase tracking-wider">
+                    Culinary Selections
+                </div>
+                <h2 class="text-3xl sm:text-4xl lg:text-5xl font-serif font-bold text-white">
+                    Explore Our <span class="gold-gradient-text">Complete Menu</span>
+                </h2>
+                <p class="text-slate-400 text-sm sm:text-base">
+                    Every dish is freshly prepared to order. Filter by category below.
                 </p>
 
-                <!-- Filter Category Tabs -->
-                <div class="flex flex-wrap justify-center gap-2 mt-8" id="menuTabs">
-                    <button class="menu-tab-btn active px-5 py-2.5 rounded-full text-xs sm:text-sm font-semibold bg-amber-500 text-stone-950 transition shadow-md" data-category="all">
+                <!-- Category Filter Tabs -->
+                <div class="flex flex-wrap items-center justify-center gap-2 pt-6" id="menu-tabs">
+                    <button onclick="filterMenu('all')" class="tab-btn active-tab px-5 py-2.5 rounded-full text-xs font-bold uppercase tracking-wider transition bg-brand-gold text-slate-950 shadow-md">
                         All Items
                     </button>
-                    <button class="menu-tab-btn px-5 py-2.5 rounded-full text-xs sm:text-sm font-semibold bg-stone-900 hover:bg-stone-800 text-stone-300 border border-stone-800 transition" data-category="srilankan">
-                        Sri Lankan Specialties
+                    <button onclick="filterMenu('rice-noodles')" class="tab-btn px-5 py-2.5 rounded-full text-xs font-bold uppercase tracking-wider transition subtle-glass text-slate-300 hover:text-white hover:border-brand-gold">
+                        Rice & Noodles
                     </button>
-                    <button class="menu-tab-btn px-5 py-2.5 rounded-full text-xs sm:text-sm font-semibold bg-stone-900 hover:bg-stone-800 text-stone-300 border border-stone-800 transition" data-category="chinese">
-                        Chinese & Wok
+                    <button onclick="filterMenu('kottu')" class="tab-btn px-5 py-2.5 rounded-full text-xs font-bold uppercase tracking-wider transition subtle-glass text-slate-300 hover:text-white hover:border-brand-gold">
+                        Kottu Specials
                     </button>
-                    <button class="menu-tab-btn px-5 py-2.5 rounded-full text-xs sm:text-sm font-semibold bg-stone-900 hover:bg-stone-800 text-stone-300 border border-stone-800 transition" data-category="western">
-                        Western & Grills
+                    <button onclick="filterMenu('mains-curries')" class="tab-btn px-5 py-2.5 rounded-full text-xs font-bold uppercase tracking-wider transition subtle-glass text-slate-300 hover:text-white hover:border-brand-gold">
+                        Mains & Curries
                     </button>
-                    <button class="menu-tab-btn px-5 py-2.5 rounded-full text-xs sm:text-sm font-semibold bg-stone-900 hover:bg-stone-800 text-stone-300 border border-stone-800 transition" data-category="platters">
-                        Family Platters
+                    <button onclick="filterMenu('bbq-grill')" class="tab-btn px-5 py-2.5 rounded-full text-xs font-bold uppercase tracking-wider transition subtle-glass text-slate-300 hover:text-white hover:border-brand-gold">
+                        BBQ & Grills
                     </button>
-                    <button class="menu-tab-btn px-5 py-2.5 rounded-full text-xs sm:text-sm font-semibold bg-stone-900 hover:bg-stone-800 text-stone-300 border border-stone-800 transition" data-category="beverages">
-                        Drinks & Desserts
+                    <button onclick="filterMenu('beverages')" class="tab-btn px-5 py-2.5 rounded-full text-xs font-bold uppercase tracking-wider transition subtle-glass text-slate-300 hover:text-white hover:border-brand-gold">
+                        Drinks & Shakes
                     </button>
                 </div>
             </div>
 
-            <!-- Menu Grid Container -->
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8" id="menuGrid">
-
-                <!-- Item 1: Special Mixed Fried Rice (Chinese) -->
-                <div class="menu-item bg-stone-900 rounded-2xl overflow-hidden border border-stone-800 hover:border-amber-500/40 transition group" data-category="chinese">
-                    <div class="relative h-56 overflow-hidden">
-                        <img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=800&q=80" alt="J'Fans Special Mixed Fried Rice" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
-                        <span class="absolute top-3 right-3 bg-amber-500 text-stone-950 font-extrabold text-xs px-3 py-1 rounded-full shadow-md">
-                            Chef's Favorite
-                        </span>
-                        <span class="absolute bottom-3 left-3 bg-stone-950/80 backdrop-blur-sm text-stone-300 text-[11px] font-medium px-2.5 py-0.5 rounded">
-                            Chinese Wok
-                        </span>
-                    </div>
-                    <div class="p-6">
-                        <div class="flex justify-between items-start mb-2">
-                            <h3 class="font-serif text-lg font-bold text-white group-hover:text-amber-400 transition">
-                                J'Fans Signature Mixed Rice
-                            </h3>
-                            <span class="text-amber-400 font-bold text-base">Rs. 1,650</span>
+            <!-- Menu Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6" id="menu-grid">
+                
+                <!-- Item 1 -->
+                <div class="menu-item rice-noodles bg-brand-card/80 border border-slate-800 rounded-2xl p-5 hover:border-brand-gold/40 transition duration-300 flex gap-4">
+                    <img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?q=80&w=400&auto=format&fit=crop" alt="Special Mixed Fried Rice" class="w-24 h-24 sm:w-28 sm:h-28 rounded-xl object-cover flex-shrink-0">
+                    <div class="flex-1 flex flex-col justify-between">
+                        <div>
+                            <h4 class="font-bold text-white text-base">J'Fans Special Mixed Fried Rice</h4>
+                            <p class="text-slate-400 text-xs mt-1 line-clamp-2">Wok-tossed basmati with chicken, prawns, egg, carrots, leeks, and house chili paste.</p>
                         </div>
-                        <p class="text-xs text-stone-400 mb-4 line-clamp-2">
-                            Fragrant wok-tossed basmati with juicy chicken, prawns, egg, fresh scallions, served with chili paste and gravy.
-                        </p>
-                        <div class="flex items-center justify-between pt-3 border-t border-stone-800">
-                            <span class="text-[11px] text-stone-400"><i class="fa-solid fa-users text-amber-500 mr-1"></i> Serves 1-2</span>
-                            <a href="https://wa.me/94767233595?text=I%20want%20to%20order%20J'Fans%20Signature%20Mixed%20Rice" target="_blank" class="text-xs font-semibold text-amber-400 hover:text-white flex items-center gap-1">
-                                Order Now <i class="fa-solid fa-chevron-right text-[10px]"></i>
+                        <div class="flex items-center justify-between pt-2 border-t border-slate-700/50">
+                            <span class="text-brand-gold font-bold text-sm">Rs. 1,650</span>
+                            <a href="https://wa.me/94740977982?text=I%20want%20to%20order%20J'Fans%20Special%20Mixed%20Fried%20Rice" target="_blank" class="text-[11px] text-slate-300 hover:text-brand-gold font-semibold flex items-center gap-1">
+                                Order <i class="fa-solid fa-plus-circle text-brand-gold"></i>
                             </a>
                         </div>
                     </div>
                 </div>
 
-                <!-- Item 2: Cheese Chicken Kottu (Sri Lankan) -->
-                <div class="menu-item bg-stone-900 rounded-2xl overflow-hidden border border-stone-800 hover:border-amber-500/40 transition group" data-category="srilankan">
-                    <div class="relative h-56 overflow-hidden">
-                        <img src="https://images.unsplash.com/photo-1589301760014-d929f3979dbc?auto=format&fit=crop&w=800&q=80" alt="Cheesy Chicken Kottu" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
-                        <span class="absolute top-3 right-3 bg-red-600 text-white font-bold text-xs px-3 py-1 rounded-full shadow-md">
-                            <i class="fa-solid fa-pepper-hot mr-1"></i> Spicy Hit
-                        </span>
-                        <span class="absolute bottom-3 left-3 bg-stone-950/80 backdrop-blur-sm text-stone-300 text-[11px] font-medium px-2.5 py-0.5 rounded">
-                            Sri Lankan Wok
-                        </span>
-                    </div>
-                    <div class="p-6">
-                        <div class="flex justify-between items-start mb-2">
-                            <h3 class="font-serif text-lg font-bold text-white group-hover:text-amber-400 transition">
-                                Melted Cheese Chicken Kottu
-                            </h3>
-                            <span class="text-amber-400 font-bold text-base">Rs. 1,550</span>
+                <!-- Item 2 -->
+                <div class="menu-item rice-noodles bg-brand-card/80 border border-slate-800 rounded-2xl p-5 hover:border-brand-gold/40 transition duration-300 flex gap-4">
+                    <img src="https://images.unsplash.com/photo-1585032226651-759b368d7246?q=80&w=400&auto=format&fit=crop" alt="Singapore Fried Noodles" class="w-24 h-24 sm:w-28 sm:h-28 rounded-xl object-cover flex-shrink-0">
+                    <div class="flex-1 flex flex-col justify-between">
+                        <div>
+                            <h4 class="font-bold text-white text-base">Singapore Style Wok Noodles</h4>
+                            <p class="text-slate-400 text-xs mt-1 line-clamp-2">Thin egg noodles tossed with curried spices, tender chicken strips, and capsicum.</p>
                         </div>
-                        <p class="text-xs text-stone-400 mb-4 line-clamp-2">
-                            Shredded godamba roti chopped with tender spiced chicken, crunchy vegetables, eggs, and drenched in rich creamy cheese.
-                        </p>
-                        <div class="flex items-center justify-between pt-3 border-t border-stone-800">
-                            <span class="text-[11px] text-stone-400"><i class="fa-solid fa-fire text-amber-500 mr-1"></i> Medium / Extra Hot</span>
-                            <a href="https://wa.me/94767233595?text=I%20want%20to%20order%20Melted%20Cheese%20Chicken%20Kottu" target="_blank" class="text-xs font-semibold text-amber-400 hover:text-white flex items-center gap-1">
-                                Order Now <i class="fa-solid fa-chevron-right text-[10px]"></i>
+                        <div class="flex items-center justify-between pt-2 border-t border-slate-700/50">
+                            <span class="text-brand-gold font-bold text-sm">Rs. 1,450</span>
+                            <a href="https://wa.me/94740977982?text=I%20want%20to%20order%20Singapore%20Style%20Wok%20Noodles" target="_blank" class="text-[11px] text-slate-300 hover:text-brand-gold font-semibold flex items-center gap-1">
+                                Order <i class="fa-solid fa-plus-circle text-brand-gold"></i>
                             </a>
                         </div>
                     </div>
                 </div>
 
-                <!-- Item 3: Hot Butter Cuttlefish (Chinese / Seafood) -->
-                <div class="menu-item bg-stone-900 rounded-2xl overflow-hidden border border-stone-800 hover:border-amber-500/40 transition group" data-category="chinese">
-                    <div class="relative h-56 overflow-hidden">
-                        <img src="https://images.unsplash.com/photo-1559847844-5315695dadae?auto=format&fit=crop&w=800&q=80" alt="Hot Butter Seafood Devilled" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
-                        <span class="absolute top-3 right-3 bg-amber-500 text-stone-950 font-extrabold text-xs px-3 py-1 rounded-full shadow-md">
-                            Best Seller
-                        </span>
-                        <span class="absolute bottom-3 left-3 bg-stone-950/80 backdrop-blur-sm text-stone-300 text-[11px] font-medium px-2.5 py-0.5 rounded">
-                            Seafood
-                        </span>
-                    </div>
-                    <div class="p-6">
-                        <div class="flex justify-between items-start mb-2">
-                            <h3 class="font-serif text-lg font-bold text-white group-hover:text-amber-400 transition">
-                                Crispy Hot Butter Cuttlefish
-                            </h3>
-                            <span class="text-amber-400 font-bold text-base">Rs. 1,950</span>
+                <!-- Item 3 -->
+                <div class="menu-item kottu bg-brand-card/80 border border-slate-800 rounded-2xl p-5 hover:border-brand-gold/40 transition duration-300 flex gap-4">
+                    <img src="https://images.unsplash.com/photo-1565299585323-38d6b0865b47?q=80&w=400&auto=format&fit=crop" alt="Roast Chicken Cheese Kottu" class="w-24 h-24 sm:w-28 sm:h-28 rounded-xl object-cover flex-shrink-0">
+                    <div class="flex-1 flex flex-col justify-between">
+                        <div>
+                            <h4 class="font-bold text-white text-base">Roast Chicken Cheese Kottu</h4>
+                            <p class="text-slate-400 text-xs mt-1 line-clamp-2">Crispy spiced roast chicken blended with hot roti, vegetables, and creamy cheese gravy.</p>
                         </div>
-                        <p class="text-xs text-stone-400 mb-4 line-clamp-2">
-                            Golden fried battered cuttlefish tossed with chili flakes, spring onions, garlic butter, and secret seasoning.
-                        </p>
-                        <div class="flex items-center justify-between pt-3 border-t border-stone-800">
-                            <span class="text-[11px] text-stone-400"><i class="fa-solid fa-crown text-amber-500 mr-1"></i> Customer #1 Pick</span>
-                            <a href="https://wa.me/94767233595?text=I%20want%20to%20order%20Crispy%20Hot%20Butter%20Cuttlefish" target="_blank" class="text-xs font-semibold text-amber-400 hover:text-white flex items-center gap-1">
-                                Order Now <i class="fa-solid fa-chevron-right text-[10px]"></i>
+                        <div class="flex items-center justify-between pt-2 border-t border-slate-700/50">
+                            <span class="text-brand-gold font-bold text-sm">Rs. 1,750</span>
+                            <a href="https://wa.me/94740977982?text=I%20want%20to%20order%20Roast%20Chicken%20Cheese%20Kottu" target="_blank" class="text-[11px] text-slate-300 hover:text-brand-gold font-semibold flex items-center gap-1">
+                                Order <i class="fa-solid fa-plus-circle text-brand-gold"></i>
                             </a>
                         </div>
                     </div>
                 </div>
 
-                <!-- Item 4: Royal Chicken Biryani Pot (Sri Lankan) -->
-                <div class="menu-item bg-stone-900 rounded-2xl overflow-hidden border border-stone-800 hover:border-amber-500/40 transition group" data-category="srilankan">
-                    <div class="relative h-56 overflow-hidden">
-                        <img src="https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?auto=format&fit=crop&w=800&q=80" alt="Royal Basmati Biryani" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
-                        <span class="absolute top-3 right-3 bg-amber-600 text-white font-bold text-xs px-3 py-1 rounded-full shadow-md">
-                            Specialty
-                        </span>
-                        <span class="absolute bottom-3 left-3 bg-stone-950/80 backdrop-blur-sm text-stone-300 text-[11px] font-medium px-2.5 py-0.5 rounded">
-                            Sri Lankan
-                        </span>
-                    </div>
-                    <div class="p-6">
-                        <div class="flex justify-between items-start mb-2">
-                            <h3 class="font-serif text-lg font-bold text-white group-hover:text-amber-400 transition">
-                                Royal Chicken Biryani Pot
-                            </h3>
-                            <span class="text-amber-400 font-bold text-base">Rs. 1,700</span>
+                <!-- Item 4 -->
+                <div class="menu-item kottu bg-brand-card/80 border border-slate-800 rounded-2xl p-5 hover:border-brand-gold/40 transition duration-300 flex gap-4">
+                    <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?q=80&w=400&auto=format&fit=crop" alt="Dolphin Kottu" class="w-24 h-24 sm:w-28 sm:h-28 rounded-xl object-cover flex-shrink-0">
+                    <div class="flex-1 flex flex-col justify-between">
+                        <div>
+                            <h4 class="font-bold text-white text-base">Hot Butter Cuttlefish Dolphin Kottu</h4>
+                            <p class="text-slate-400 text-xs mt-1 line-clamp-2">Square cut parotta chunks simmered in spicy curry topped with crunchy hot butter cuttlefish.</p>
                         </div>
-                        <p class="text-xs text-stone-400 mb-4 line-clamp-2">
-                            Slow-cooked aromatic basmati rice with whole spices, tender chicken leg, boiled egg, mint sambol, raita, and Malay pickle.
-                        </p>
-                        <div class="flex items-center justify-between pt-3 border-t border-stone-800">
-                            <span class="text-[11px] text-stone-400"><i class="fa-solid fa-bowl-food text-amber-500 mr-1"></i> Full Set with Condiments</span>
-                            <a href="https://wa.me/94767233595?text=I%20want%20to%20order%20Royal%20Chicken%20Biryani%20Pot" target="_blank" class="text-xs font-semibold text-amber-400 hover:text-white flex items-center gap-1">
-                                Order Now <i class="fa-solid fa-chevron-right text-[10px]"></i>
+                        <div class="flex items-center justify-between pt-2 border-t border-slate-700/50">
+                            <span class="text-brand-gold font-bold text-sm">Rs. 2,150</span>
+                            <a href="https://wa.me/94740977982?text=I%20want%20to%20order%20Hot%20Butter%20Cuttlefish%20Dolphin%20Kottu" target="_blank" class="text-[11px] text-slate-300 hover:text-brand-gold font-semibold flex items-center gap-1">
+                                Order <i class="fa-solid fa-plus-circle text-brand-gold"></i>
                             </a>
                         </div>
                     </div>
                 </div>
 
-                <!-- Item 5: Mega Family Feast Platter (Family Platters) -->
-                <div class="menu-item bg-stone-900 rounded-2xl overflow-hidden border border-amber-500/50 shadow-lg shadow-amber-500/10 hover:border-amber-400 transition group" data-category="platters">
-                    <div class="relative h-56 overflow-hidden">
-                        <img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=800&q=80" alt="J'Fans Mega Family Feast Platter" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
-                        <span class="absolute top-3 right-3 bg-gradient-to-r from-amber-500 to-amber-600 text-stone-950 font-extrabold text-xs px-3 py-1 rounded-full shadow-md">
-                            Family Value Pack
-                        </span>
-                        <span class="absolute bottom-3 left-3 bg-stone-950/80 backdrop-blur-sm text-stone-300 text-[11px] font-medium px-2.5 py-0.5 rounded">
-                            Family Platter
-                        </span>
-                    </div>
-                    <div class="p-6">
-                        <div class="flex justify-between items-start mb-2">
-                            <h3 class="font-serif text-lg font-bold text-white group-hover:text-amber-400 transition">
-                                J'Fans Mega Feast Platter
-                            </h3>
-                            <span class="text-amber-400 font-bold text-base">Rs. 5,800</span>
+                <!-- Item 5 -->
+                <div class="menu-item mains-curries bg-brand-card/80 border border-slate-800 rounded-2xl p-5 hover:border-brand-gold/40 transition duration-300 flex gap-4">
+                    <img src="https://images.unsplash.com/photo-1567188040759-fb8a883dc6d8?q=80&w=400&auto=format&fit=crop" alt="Hot Butter Cuttlefish" class="w-24 h-24 sm:w-28 sm:h-28 rounded-xl object-cover flex-shrink-0">
+                    <div class="flex-1 flex flex-col justify-between">
+                        <div>
+                            <h4 class="font-bold text-white text-base">Crispy Hot Butter Cuttlefish (HBC)</h4>
+                            <p class="text-slate-400 text-xs mt-1 line-clamp-2">Golden battered fresh cuttlefish rings tossed with butter, spring onions, capsicum, and dry chili.</p>
                         </div>
-                        <p class="text-xs text-stone-400 mb-4 line-clamp-2">
-                            Large portion Mixed Rice or Noodles, Devilled Chicken, Hot Butter Cuttlefish, 4 BBQ Sausages, French Fries, Salad & 1.5L Beverage.
-                        </p>
-                        <div class="flex items-center justify-between pt-3 border-t border-stone-800">
-                            <span class="text-[11px] text-stone-400"><i class="fa-solid fa-people-group text-amber-500 mr-1"></i> Feeds 4 – 5 Persons</span>
-                            <a href="https://wa.me/94767233595?text=I%20want%20to%20order%20J'Fans%20Mega%20Feast%20Platter" target="_blank" class="text-xs font-semibold text-amber-400 hover:text-white flex items-center gap-1">
-                                Order Now <i class="fa-solid fa-chevron-right text-[10px]"></i>
+                        <div class="flex items-center justify-between pt-2 border-t border-slate-700/50">
+                            <span class="text-brand-gold font-bold text-sm">Rs. 1,950</span>
+                            <a href="https://wa.me/94740977982?text=I%20want%20to%20order%20Crispy%20Hot%20Butter%20Cuttlefish" target="_blank" class="text-[11px] text-slate-300 hover:text-brand-gold font-semibold flex items-center gap-1">
+                                Order <i class="fa-solid fa-plus-circle text-brand-gold"></i>
                             </a>
                         </div>
                     </div>
                 </div>
 
-                <!-- Item 6: Stacked Burger (Western) -->
-                <div class="menu-item bg-stone-900 rounded-2xl overflow-hidden border border-stone-800 hover:border-amber-500/40 transition group" data-category="western">
-                    <div class="relative h-56 overflow-hidden">
-                        <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=800&q=80" alt="Crispy Double Patty Burger" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
-                        <span class="absolute top-3 right-3 bg-stone-800 text-amber-400 font-bold text-xs px-3 py-1 rounded-full border border-amber-500/30">
-                            Western Grill
-                        </span>
-                        <span class="absolute bottom-3 left-3 bg-stone-950/80 backdrop-blur-sm text-stone-300 text-[11px] font-medium px-2.5 py-0.5 rounded">
-                            Burgers & Grills
-                        </span>
-                    </div>
-                    <div class="p-6">
-                        <div class="flex justify-between items-start mb-2">
-                            <h3 class="font-serif text-lg font-bold text-white group-hover:text-amber-400 transition">
-                                J'Fans Stacked Beef / Chicken Burger
-                            </h3>
-                            <span class="text-amber-400 font-bold text-base">Rs. 1,450</span>
+                <!-- Item 6 -->
+                <div class="menu-item mains-curries bg-brand-card/80 border border-slate-800 rounded-2xl p-5 hover:border-brand-gold/40 transition duration-300 flex gap-4">
+                    <img src="https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?q=80&w=400&auto=format&fit=crop" alt="Devilled Chicken" class="w-24 h-24 sm:w-28 sm:h-28 rounded-xl object-cover flex-shrink-0">
+                    <div class="flex-1 flex flex-col justify-between">
+                        <div>
+                            <h4 class="font-bold text-white text-base">Sri Lankan Devilled Chicken</h4>
+                            <p class="text-slate-400 text-xs mt-1 line-clamp-2">Tender fried chicken tossed in sweet, sour, and fiery chili sauce with banana peppers and onions.</p>
                         </div>
-                        <p class="text-xs text-stone-400 mb-4 line-clamp-2">
-                            Juicy grilled patty layered with cheddar cheese, caramelized onions, crisp lettuce, house mayo, served with salted fries.
-                        </p>
-                        <div class="flex items-center justify-between pt-3 border-t border-stone-800">
-                            <span class="text-[11px] text-stone-400"><i class="fa-solid fa-utensils text-amber-500 mr-1"></i> Includes Crispy Fries</span>
-                            <a href="https://wa.me/94767233595?text=I%20want%20to%20order%20J'Fans%20Stacked%20Burger" target="_blank" class="text-xs font-semibold text-amber-400 hover:text-white flex items-center gap-1">
-                                Order Now <i class="fa-solid fa-chevron-right text-[10px]"></i>
+                        <div class="flex items-center justify-between pt-2 border-t border-slate-700/50">
+                            <span class="text-brand-gold font-bold text-sm">Rs. 1,350</span>
+                            <a href="https://wa.me/94740977982?text=I%20want%20to%20order%20Sri%20Lankan%20Devilled%20Chicken" target="_blank" class="text-[11px] text-slate-300 hover:text-brand-gold font-semibold flex items-center gap-1">
+                                Order <i class="fa-solid fa-plus-circle text-brand-gold"></i>
                             </a>
                         </div>
                     </div>
                 </div>
 
-                <!-- Item 7: Sizzling Seafood Platter (Western & Grills) -->
-                <div class="menu-item bg-stone-900 rounded-2xl overflow-hidden border border-stone-800 hover:border-amber-500/40 transition group" data-category="western">
-                    <div class="relative h-56 overflow-hidden">
-                        <img src="https://images.unsplash.com/photo-1615141982883-c7ad0e69fd62?auto=format&fit=crop&w=800&q=80" alt="Mixed Seafood Sizzler" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
-                        <span class="absolute top-3 right-3 bg-red-700 text-white font-bold text-xs px-3 py-1 rounded-full">
-                            Sizzling Hot
-                        </span>
-                        <span class="absolute bottom-3 left-3 bg-stone-950/80 backdrop-blur-sm text-stone-300 text-[11px] font-medium px-2.5 py-0.5 rounded">
-                            Grill Sizzler
-                        </span>
-                    </div>
-                    <div class="p-6">
-                        <div class="flex justify-between items-start mb-2">
-                            <h3 class="font-serif text-lg font-bold text-white group-hover:text-amber-400 transition">
-                                Sizzling Seafood Platter
-                            </h3>
-                            <span class="text-amber-400 font-bold text-base">Rs. 2,850</span>
+                <!-- Item 7 -->
+                <div class="menu-item bbq-grill bg-brand-card/80 border border-slate-800 rounded-2xl p-5 hover:border-brand-gold/40 transition duration-300 flex gap-4">
+                    <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?q=80&w=400&auto=format&fit=crop" alt="BBQ Chicken" class="w-24 h-24 sm:w-28 sm:h-28 rounded-xl object-cover flex-shrink-0">
+                    <div class="flex-1 flex flex-col justify-between">
+                        <div>
+                            <h4 class="font-bold text-white text-base">Charcoal Grilled BBQ Chicken</h4>
+                            <p class="text-slate-400 text-xs mt-1 line-clamp-2">Smoky marinated quarter chicken glazed with honey BBQ sauce, served with coleslaw & wedges.</p>
                         </div>
-                        <p class="text-xs text-stone-400 mb-4 line-clamp-2">
-                            Fresh jumbo prawns, fish fillet, and calamari served on a smoking iron plate with buttered vegetables and garlic mash.
-                        </p>
-                        <div class="flex items-center justify-between pt-3 border-t border-stone-800">
-                            <span class="text-[11px] text-stone-400"><i class="fa-solid fa-fire-burner text-amber-500 mr-1"></i> Live Sizzler</span>
-                            <a href="https://wa.me/94767233595?text=I%20want%20to%20order%20Sizzling%20Seafood%20Platter" target="_blank" class="text-xs font-semibold text-amber-400 hover:text-white flex items-center gap-1">
-                                Order Now <i class="fa-solid fa-chevron-right text-[10px]"></i>
+                        <div class="flex items-center justify-between pt-2 border-t border-slate-700/50">
+                            <span class="text-brand-gold font-bold text-sm">Rs. 1,250</span>
+                            <a href="https://wa.me/94740977982?text=I%20want%20to%20order%20Charcoal%20Grilled%20BBQ%20Chicken" target="_blank" class="text-[11px] text-slate-300 hover:text-brand-gold font-semibold flex items-center gap-1">
+                                Order <i class="fa-solid fa-plus-circle text-brand-gold"></i>
                             </a>
                         </div>
                     </div>
                 </div>
 
-                <!-- Item 8: Tropical Passion Mojito (Beverages) -->
-                <div class="menu-item bg-stone-900 rounded-2xl overflow-hidden border border-stone-800 hover:border-amber-500/40 transition group" data-category="beverages">
-                    <div class="relative h-56 overflow-hidden">
-                        <img src="https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?auto=format&fit=crop&w=800&q=80" alt="Fresh Fruit Mojito & Mocktail" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
-                        <span class="absolute top-3 right-3 bg-emerald-600 text-white font-bold text-xs px-3 py-1 rounded-full">
-                            Chilled
-                        </span>
-                        <span class="absolute bottom-3 left-3 bg-stone-950/80 backdrop-blur-sm text-stone-300 text-[11px] font-medium px-2.5 py-0.5 rounded">
-                            Beverages
-                        </span>
-                    </div>
-                    <div class="p-6">
-                        <div class="flex justify-between items-start mb-2">
-                            <h3 class="font-serif text-lg font-bold text-white group-hover:text-amber-400 transition">
-                                Tropical Passion Mojito
-                            </h3>
-                            <span class="text-amber-400 font-bold text-base">Rs. 650</span>
+                <!-- Item 8 -->
+                <div class="menu-item beverages bg-brand-card/80 border border-slate-800 rounded-2xl p-5 hover:border-brand-gold/40 transition duration-300 flex gap-4">
+                    <img src="https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?q=80&w=400&auto=format&fit=crop" alt="Fresh Mojito" class="w-24 h-24 sm:w-28 sm:h-28 rounded-xl object-cover flex-shrink-0">
+                    <div class="flex-1 flex flex-col justify-between">
+                        <div>
+                            <h4 class="font-bold text-white text-base">Fresh Mint Lime Mojito</h4>
+                            <p class="text-slate-400 text-xs mt-1 line-clamp-2">Crushed fresh mint leaves, zesty lime juice, and sparkling soda on ice.</p>
                         </div>
-                        <p class="text-xs text-stone-400 mb-4 line-clamp-2">
-                            Fresh passion fruit pulp crushed with garden mint, lime wedges, sparkling soda, and crushed ice.
-                        </p>
-                        <div class="flex items-center justify-between pt-3 border-t border-stone-800">
-                            <span class="text-[11px] text-stone-400"><i class="fa-solid fa-glass-water text-amber-500 mr-1"></i> Refreshing & 100% Non-Alcoholic</span>
-                            <a href="https://wa.me/94767233595?text=I%20want%20to%20order%20Tropical%20Passion%20Mojito" target="_blank" class="text-xs font-semibold text-amber-400 hover:text-white flex items-center gap-1">
-                                Order Now <i class="fa-solid fa-chevron-right text-[10px]"></i>
+                        <div class="flex items-center justify-between pt-2 border-t border-slate-700/50">
+                            <span class="text-brand-gold font-bold text-sm">Rs. 650</span>
+                            <a href="https://wa.me/94740977982?text=I%20want%20to%20order%20Fresh%20Mint%20Lime%20Mojito" target="_blank" class="text-[11px] text-slate-300 hover:text-brand-gold font-semibold flex items-center gap-1">
+                                Order <i class="fa-solid fa-plus-circle text-brand-gold"></i>
                             </a>
                         </div>
                     </div>
                 </div>
 
-                <!-- Item 9: Chocolate Lava Delight (Desserts) -->
-                <div class="menu-item bg-stone-900 rounded-2xl overflow-hidden border border-stone-800 hover:border-amber-500/40 transition group" data-category="beverages">
-                    <div class="relative h-56 overflow-hidden">
-                        <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=800&q=80" alt="Molten Chocolate Cake" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
-                        <span class="absolute top-3 right-3 bg-amber-500 text-stone-950 font-bold text-xs px-3 py-1 rounded-full">
-                            Sweet Treat
-                        </span>
-                        <span class="absolute bottom-3 left-3 bg-stone-950/80 backdrop-blur-sm text-stone-300 text-[11px] font-medium px-2.5 py-0.5 rounded">
-                            Dessert
-                        </span>
-                    </div>
-                    <div class="p-6">
-                        <div class="flex justify-between items-start mb-2">
-                            <h3 class="font-serif text-lg font-bold text-white group-hover:text-amber-400 transition">
-                                Warm Chocolate Lava Delight
-                            </h3>
-                            <span class="text-amber-400 font-bold text-base">Rs. 850</span>
+                <!-- Item 9 -->
+                <div class="menu-item beverages bg-brand-card/80 border border-slate-800 rounded-2xl p-5 hover:border-brand-gold/40 transition duration-300 flex gap-4">
+                    <img src="https://images.unsplash.com/photo-1572490122747-3968b75cc699?q=80&w=400&auto=format&fit=crop" alt="Chocolate Milkshake" class="w-24 h-24 sm:w-28 sm:h-28 rounded-xl object-cover flex-shrink-0">
+                    <div class="flex-1 flex flex-col justify-between">
+                        <div>
+                            <h4 class="font-bold text-white text-base">Rich Belgian Chocolate Shake</h4>
+                            <p class="text-slate-400 text-xs mt-1 line-clamp-2">Creamy ice cream blended with rich cocoa, chocolate chips, and whipped cream topping.</p>
                         </div>
-                        <p class="text-xs text-stone-400 mb-4 line-clamp-2">
-                            Gooey Belgian chocolate center encased in warm fluffy sponge, served with creamy vanilla bean gelato.
-                        </p>
-                        <div class="flex items-center justify-between pt-3 border-t border-stone-800">
-                            <span class="text-[11px] text-stone-400"><i class="fa-solid fa-ice-cream text-amber-500 mr-1"></i> With Vanilla Gelato</span>
-                            <a href="https://wa.me/94767233595?text=I%20want%20to%20order%20Warm%20Chocolate%20Lava%20Delight" target="_blank" class="text-xs font-semibold text-amber-400 hover:text-white flex items-center gap-1">
-                                Order Now <i class="fa-solid fa-chevron-right text-[10px]"></i>
+                        <div class="flex items-center justify-between pt-2 border-t border-slate-700/50">
+                            <span class="text-brand-gold font-bold text-sm">Rs. 750</span>
+                            <a href="https://wa.me/94740977982?text=I%20want%20to%20order%20Rich%20Belgian%20Chocolate%20Shake" target="_blank" class="text-[11px] text-slate-300 hover:text-brand-gold font-semibold flex items-center gap-1">
+                                Order <i class="fa-solid fa-plus-circle text-brand-gold"></i>
                             </a>
                         </div>
                     </div>
                 </div>
 
-            </div>
-
-            <!-- Inquire Full Menu Banner -->
-            <div class="mt-14 text-center bg-stone-900 border border-stone-800 rounded-2xl p-8 max-w-4xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-6">
-                <div class="text-left">
-                    <h4 class="text-lg font-bold text-white">Looking for customized catering or full dine-in menu?</h4>
-                    <p class="text-xs sm:text-sm text-stone-400">We offer over 60+ dishes including Sri Lankan rice & curry, noodles, soups, and bites.</p>
-                </div>
-                <a href="tel:0767233595" class="px-6 py-3 rounded-full bg-amber-500 hover:bg-amber-400 text-stone-950 font-bold text-sm whitespace-nowrap transition flex items-center gap-2">
-                    <i class="fa-solid fa-phone"></i> Inquire Full Menu
-                </a>
             </div>
         </div>
     </section>
 
-    <!-- 6. Special Offers & Promotions -->
-    <section id="offers" class="py-20 bg-gradient-to-b from-stone-950 to-stone-900 relative">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center max-w-3xl mx-auto mb-12">
-                <span class="text-amber-400 text-xs uppercase font-bold tracking-widest block mb-2">Exclusive Deals</span>
-                <h2 class="font-serif text-3xl sm:text-4xl font-bold text-white">Special Family Offers</h2>
-            </div>
-
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-                <!-- Deal 1 -->
-                <div class="bg-gradient-to-br from-stone-900 to-stone-950 p-8 rounded-3xl border border-stone-800 relative hover:border-amber-500/50 transition">
-                    <span class="px-3 py-1 rounded-full bg-amber-500/10 text-amber-400 text-xs font-bold uppercase tracking-wider mb-4 inline-block">
-                        Weekend Special
-                    </span>
-                    <h3 class="font-serif text-2xl font-bold text-white mb-2">Family Weekend Feast</h3>
-                    <p class="text-stone-400 text-xs sm:text-sm mb-6">
-                        Order any 2 Large Fried Rice or Biryani portions and get a free Chef's Special Devilled Chicken appetizer.
-                    </p>
-                    <div class="text-2xl font-extrabold text-amber-400 mb-6">Save 15%</div>
-                    <a href="https://wa.me/94767233595?text=I%20want%20to%20claim%20the%20Family%20Weekend%20Feast%20Deal" target="_blank" class="block text-center w-full py-3 rounded-xl bg-stone-800 hover:bg-amber-500 hover:text-stone-950 text-white font-semibold text-xs transition">
-                        Claim Weekend Deal
-                    </a>
-                </div>
-
-                <!-- Deal 2 (Highlighted) -->
-                <div class="bg-gradient-to-br from-amber-500/15 via-stone-900 to-stone-950 p-8 rounded-3xl border-2 border-amber-500 relative transform md:-translate-y-2 shadow-xl shadow-amber-500/10">
-                    <span class="px-3 py-1 rounded-full bg-amber-500 text-stone-950 text-xs font-extrabold uppercase tracking-wider mb-4 inline-block">
-                        Most Popular Celebration
-                    </span>
-                    <h3 class="font-serif text-2xl font-bold text-white mb-2">Birthday & Party Package</h3>
-                    <p class="text-stone-300 text-xs sm:text-sm mb-6">
-                        Celebrate your loved one's birthday at J'Fans Maharagama. Free table decor setup + Complimentary dessert platter for parties over 8 guests.
-                    </p>
-                    <div class="text-2xl font-extrabold text-amber-400 mb-6">Free Party Setup</div>
-                    <a href="#reservation" class="block text-center w-full py-3.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-stone-950 font-bold text-sm shadow-lg shadow-amber-500/20 transition">
-                        Book Birthday Table
-                    </a>
-                </div>
-
-                <!-- Deal 3 -->
-                <div class="bg-gradient-to-br from-stone-900 to-stone-950 p-8 rounded-3xl border border-stone-800 relative hover:border-amber-500/50 transition">
-                    <span class="px-3 py-1 rounded-full bg-amber-500/10 text-amber-400 text-xs font-bold uppercase tracking-wider mb-4 inline-block">
-                        Office & Takeaway
-                    </span>
-                    <h3 class="font-serif text-2xl font-bold text-white mb-2">Corporate Lunch Boxes</h3>
-                    <p class="text-stone-400 text-xs sm:text-sm mb-6">
-                        Bulk lunch orders for offices, banks, and gatherings around Maharagama, Pannipitiya & Nugegoda. Free doorstep delivery for 10+ packs.
-                    </p>
-                    <div class="text-2xl font-extrabold text-amber-400 mb-6">Free Delivery</div>
-                    <a href="tel:0767233595" class="block text-center w-full py-3 rounded-xl bg-stone-800 hover:bg-amber-500 hover:text-stone-950 text-white font-semibold text-xs transition">
-                        Call for Bulk Orders
-                    </a>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- 7. Why Choose Us / Dining Experience -->
-    <section id="experience" class="py-24 bg-stone-900 relative">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
-                <div>
-                    <span class="text-amber-400 text-xs uppercase font-bold tracking-widest block mb-2">Maharagama's Best</span>
-                    <h2 class="font-serif text-3xl sm:text-5xl font-bold text-white mb-6">
-                        Why Families in Maharagama Choose J'Fans
+    <!-- Table Reservation & WhatsApp Booking Section -->
+    <section id="reservation" class="py-24 bg-brand-dark relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                
+                <!-- Left Info -->
+                <div class="lg:col-span-5 space-y-6">
+                    <div class="inline-block px-3.5 py-1 rounded-full bg-amber-500/10 text-brand-gold border border-brand-gold/30 text-xs font-semibold uppercase tracking-wider">
+                        Book Ahead
+                    </div>
+                    <h2 class="text-3xl sm:text-4xl lg:text-5xl font-serif font-bold text-white leading-tight">
+                        Reserve Your <br class="hidden sm:inline" />
+                        <span class="gold-gradient-text">Family Table</span>
                     </h2>
-                    <p class="text-stone-300 text-sm sm:text-base mb-8">
-                        We understand what makes family dining enjoyable: delicious food everyone loves, a relaxing atmosphere, friendly service, and great value for money.
+                    <p class="text-slate-300 text-sm sm:text-base leading-relaxed">
+                        Planning a special dinner, weekend family outing, or a birthday celebration in Maharagama? Book your table online in seconds.
                     </p>
 
-                    <div class="space-y-6">
-                        <div class="flex items-start gap-4">
-                            <div class="w-12 h-12 rounded-xl bg-amber-500/10 border border-amber-500/20 flex items-center justify-center text-amber-400 text-xl flex-shrink-0">
-                                <i class="fa-solid fa-snowflake"></i>
+                    <div class="space-y-4 pt-2">
+                        <div class="flex items-center gap-4 bg-brand-card/50 p-4 rounded-xl border border-slate-800">
+                            <div class="w-10 h-10 rounded-lg bg-brand-gold/10 text-brand-gold flex items-center justify-center text-lg">
+                                <i class="fa-solid fa-phone-volume"></i>
                             </div>
                             <div>
-                                <h4 class="text-base font-bold text-white">Full Air-Conditioned Comfort</h4>
-                                <p class="text-xs sm:text-sm text-stone-400">Dine in our clean, air-conditioned dining halls with pleasant ambient lighting.</p>
+                                <p class="text-xs text-slate-400 font-medium">Direct Booking Hotlines</p>
+                                <p class="text-white font-bold text-sm">076 723 3595 / 074 097 7982</p>
                             </div>
                         </div>
 
-                        <div class="flex items-start gap-4">
-                            <div class="w-12 h-12 rounded-xl bg-amber-500/10 border border-amber-500/20 flex items-center justify-center text-amber-400 text-xl flex-shrink-0">
-                                <i class="fa-solid fa-square-parking"></i>
-                            </div>
-                            <div>
-                                <h4 class="text-base font-bold text-white">Hassle-Free Parking</h4>
-                                <p class="text-xs sm:text-sm text-stone-400">Convenient parking space accessible directly from High Level Road, Maharagama.</p>
-                            </div>
-                        </div>
-
-                        <div class="flex items-start gap-4">
-                            <div class="w-12 h-12 rounded-xl bg-amber-500/10 border border-amber-500/20 flex items-center justify-center text-amber-400 text-xl flex-shrink-0">
-                                <i class="fa-solid fa-wifi"></i>
+                        <div class="flex items-center gap-4 bg-brand-card/50 p-4 rounded-xl border border-slate-800">
+                            <div class="w-10 h-10 rounded-lg bg-emerald-500/10 text-emerald-400 flex items-center justify-center text-lg">
+                                <i class="fa-brands fa-whatsapp"></i>
                             </div>
                             <div>
-                                <h4 class="text-base font-bold text-white">Free High-Speed Wi-Fi & Friendly Service</h4>
-                                <p class="text-xs sm:text-sm text-stone-400">Stay connected while our team ensures your dining experience is completely hassle-free.</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="grid grid-cols-2 gap-4">
-                    <img src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=600&q=80" alt="Family Dining Fun" class="rounded-2xl object-cover h-64 w-full border border-stone-800 shadow-lg">
-                    <img src="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?auto=format&fit=crop&w=600&q=80" alt="Chef preparing fresh food" class="rounded-2xl object-cover h-64 w-full mt-8 border border-stone-800 shadow-lg">
-                    <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=600&q=80" alt="Warm ambiance" class="rounded-2xl object-cover h-64 w-full border border-stone-800 shadow-lg">
-                    <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=600&q=80" alt="Restaurant Interior" class="rounded-2xl object-cover h-64 w-full mt-8 border border-stone-800 shadow-lg">
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- 8. Photo Gallery Section -->
-    <section id="gallery" class="py-24 bg-stone-950">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center max-w-3xl mx-auto mb-14">
-                <span class="text-amber-400 text-xs uppercase font-bold tracking-widest block mb-2">Moments & Cuisines</span>
-                <h2 class="font-serif text-3xl sm:text-4xl font-bold text-white mb-4">A Peek Inside J'Fans</h2>
-                <p class="text-stone-400 text-sm">A glance at our atmosphere, dishes, and dining experience.</p>
-            </div>
-
-            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
-                <div class="group relative overflow-hidden rounded-2xl h-60">
-                    <img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=600&q=80" alt="Wok Specials" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
-                    <div class="absolute inset-0 bg-gradient-to-t from-stone-950/80 via-transparent opacity-0 group-hover:opacity-100 transition flex items-end p-4">
-                        <span class="text-xs font-semibold text-white">Signature Wok Rice</span>
-                    </div>
-                </div>
-                <div class="group relative overflow-hidden rounded-2xl h-60">
-                    <img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=600&q=80" alt="BBQ & Grills" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
-                    <div class="absolute inset-0 bg-gradient-to-t from-stone-950/80 via-transparent opacity-0 group-hover:opacity-100 transition flex items-end p-4">
-                        <span class="text-xs font-semibold text-white">Sizzling Grills</span>
-                    </div>
-                </div>
-                <div class="group relative overflow-hidden rounded-2xl h-60">
-                    <img src="https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?auto=format&fit=crop&w=600&q=80" alt="Mocktails" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
-                    <div class="absolute inset-0 bg-gradient-to-t from-stone-950/80 via-transparent opacity-0 group-hover:opacity-100 transition flex items-end p-4">
-                        <span class="text-xs font-semibold text-white">Tropical Mocktails</span>
-                    </div>
-                </div>
-                <div class="group relative overflow-hidden rounded-2xl h-60">
-                    <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=600&q=80" alt="Juicy Burger" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
-                    <div class="absolute inset-0 bg-gradient-to-t from-stone-950/80 via-transparent opacity-0 group-hover:opacity-100 transition flex items-end p-4">
-                        <span class="text-xs font-semibold text-white">Loaded Burgers</span>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- 9. Customer Testimonials -->
-    <section id="reviews" class="py-24 bg-stone-900">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center max-w-3xl mx-auto mb-14">
-                <span class="text-amber-400 text-xs uppercase font-bold tracking-widest block mb-2">Customer Feedback</span>
-                <h2 class="font-serif text-3xl sm:text-4xl font-bold text-white mb-4">What Our Guests Say</h2>
-                <div class="flex items-center justify-center gap-1 text-amber-400 text-lg">
-                    <i class="fa-solid fa-star"></i>
-                    <i class="fa-solid fa-star"></i>
-                    <i class="fa-solid fa-star"></i>
-                    <i class="fa-solid fa-star"></i>
-                    <i class="fa-solid fa-star"></i>
-                    <span class="text-stone-300 text-xs font-bold ml-2">4.9 / 5.0 Rating in Maharagama</span>
-                </div>
-            </div>
-
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-                <!-- Review 1 -->
-                <div class="bg-stone-950 p-8 rounded-2xl border border-stone-800 flex flex-col justify-between">
-                    <div>
-                        <div class="flex text-amber-400 text-xs mb-4 gap-1">
-                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
-                        </div>
-                        <p class="text-stone-300 text-sm italic mb-6 leading-relaxed">
-                            "The Cheese Kottu and Hot Butter Cuttlefish here are among the best in Maharagama! Very generous portions, clean environment, and courteous staff."
-                        </p>
-                    </div>
-                    <div class="flex items-center gap-3 pt-4 border-t border-stone-800">
-                        <div class="w-10 h-10 rounded-full bg-amber-500/20 text-amber-400 font-bold flex items-center justify-center text-sm">
-                            KP
-                        </div>
-                        <div>
-                            <h4 class="text-sm font-bold text-white">Kasun Perera</h4>
-                            <p class="text-[11px] text-stone-400">Maharagama Resident</p>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Review 2 -->
-                <div class="bg-stone-950 p-8 rounded-2xl border border-stone-800 flex flex-col justify-between">
-                    <div>
-                        <div class="flex text-amber-400 text-xs mb-4 gap-1">
-                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
-                        </div>
-                        <p class="text-stone-300 text-sm italic mb-6 leading-relaxed">
-                            "We celebrated my sister's birthday with 12 people at J'Fans. The Mega Family Platter was huge and tasted great. They also helped with the table arrangements."
-                        </p>
-                    </div>
-                    <div class="flex items-center gap-3 pt-4 border-t border-stone-800">
-                        <div class="w-10 h-10 rounded-full bg-amber-500/20 text-amber-400 font-bold flex items-center justify-center text-sm">
-                            DF
-                        </div>
-                        <div>
-                            <h4 class="text-sm font-bold text-white">Dilhani Fernando</h4>
-                            <p class="text-[11px] text-stone-400">Family Gathering Guest</p>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Review 3 -->
-                <div class="bg-stone-950 p-8 rounded-2xl border border-stone-800 flex flex-col justify-between">
-                    <div>
-                        <div class="flex text-amber-400 text-xs mb-4 gap-1">
-                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
-                        </div>
-                        <p class="text-stone-300 text-sm italic mb-6 leading-relaxed">
-                            "Prompt takeaway service and freshly prepared food. Contacting them directly via 0767233595 makes ordering quick and convenient."
-                        </p>
-                    </div>
-                    <div class="flex items-center gap-3 pt-4 border-t border-stone-800">
-                        <div class="w-10 h-10 rounded-full bg-amber-500/20 text-amber-400 font-bold flex items-center justify-center text-sm">
-                            RJ
-                        </div>
-                        <div>
-                            <h4 class="text-sm font-bold text-white">Ramesh Jayawardena</h4>
-                            <p class="text-[11px] text-stone-400">Regular Customer</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- 10. Table Reservation & Booking Form Section -->
-    <section id="reservation" class="py-24 bg-stone-950 relative">
-        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="bg-stone-900 border border-stone-800 rounded-3xl p-8 sm:p-12 shadow-2xl relative overflow-hidden">
-                <div class="text-center max-w-xl mx-auto mb-10">
-                    <span class="text-amber-400 text-xs uppercase font-bold tracking-widest block mb-2">Hassle-Free Dining</span>
-                    <h2 class="font-serif text-3xl sm:text-4xl font-bold text-white mb-3">Book Your Table</h2>
-                    <p class="text-stone-400 text-xs sm:text-sm">
-                        Planning a family lunch, dinner, or celebration? Reserve your table in advance.
-                    </p>
-                </div>
-
-                <form id="bookingForm" class="space-y-6">
-                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
-                        <div>
-                            <label class="block text-xs font-semibold text-stone-300 uppercase mb-2">Full Name *</label>
-                            <input type="text" id="custName" required placeholder="Your Name" class="w-full px-4 py-3 rounded-xl bg-stone-950 border border-stone-800 text-white placeholder-stone-500 focus:outline-none focus:border-amber-500 text-sm">
-                        </div>
-                        <div>
-                            <label class="block text-xs font-semibold text-stone-300 uppercase mb-2">Phone Number *</label>
-                            <input type="tel" id="custPhone" required placeholder="07x xxx xxxx" class="w-full px-4 py-3 rounded-xl bg-stone-950 border border-stone-800 text-white placeholder-stone-500 focus:outline-none focus:border-amber-500 text-sm">
-                        </div>
-                        <div>
-                            <label class="block text-xs font-semibold text-stone-300 uppercase mb-2">Reservation Date *</label>
-                            <input type="date" id="bookDate" required class="w-full px-4 py-3 rounded-xl bg-stone-950 border border-stone-800 text-white placeholder-stone-500 focus:outline-none focus:border-amber-500 text-sm">
-                        </div>
-                        <div>
-                            <label class="block text-xs font-semibold text-stone-300 uppercase mb-2">Time Slot *</label>
-                            <select id="bookTime" required class="w-full px-4 py-3 rounded-xl bg-stone-950 border border-stone-800 text-white focus:outline-none focus:border-amber-500 text-sm">
-                                <option value="12:00 PM">12:00 PM (Lunch)</option>
-                                <option value="01:00 PM">01:00 PM (Lunch)</option>
-                                <option value="02:00 PM">02:00 PM (Lunch)</option>
-                                <option value="06:30 PM">06:30 PM (Dinner)</option>
-                                <option value="07:30 PM" selected>07:30 PM (Dinner Peak)</option>
-                                <option value="08:30 PM">08:30 PM (Dinner)</option>
-                                <option value="09:30 PM">09:30 PM (Late Night)</option>
-                            </select>
-                        </div>
-                        <div>
-                            <label class="block text-xs font-semibold text-stone-300 uppercase mb-2">Number of Guests *</label>
-                            <select id="guestCount" required class="w-full px-4 py-3 rounded-xl bg-stone-950 border border-stone-800 text-white focus:outline-none focus:border-amber-500 text-sm">
-                                <option value="2 People">2 Guests</option>
-                                <option value="4 People" selected>4 Guests (Family Table)</option>
-                                <option value="6 People">6 Guests (Large Family)</option>
-                                <option value="8+ People">8+ Guests (Celebration / Group)</option>
-                                <option value="15+ People">15+ Guests (Private Area Booking)</option>
-                            </select>
-                        </div>
-                        <div>
-                            <label class="block text-xs font-semibold text-stone-300 uppercase mb-2">Dining Preference</label>
-                            <select id="seatingPref" class="w-full px-4 py-3 rounded-xl bg-stone-950 border border-stone-800 text-white focus:outline-none focus:border-amber-500 text-sm">
-                                <option value="AC Main Hall">AC Main Dining Hall</option>
-                                <option value="Cozy Family Booth">Cozy Family Booth</option>
-                                <option value="Birthday Party Setup">Birthday Celebration Area</option>
-                            </select>
-                        </div>
-                    </div>
-
-                    <div>
-                        <label class="block text-xs font-semibold text-stone-300 uppercase mb-2">Special Requests / Notes</label>
-                        <textarea id="specialNotes" rows="3" placeholder="Toddler chairs, dietary preferences, birthday cake arrangements..." class="w-full px-4 py-3 rounded-xl bg-stone-950 border border-stone-800 text-white placeholder-stone-500 focus:outline-none focus:border-amber-500 text-sm"></textarea>
-                    </div>
-
-                    <button type="submit" class="w-full py-4 rounded-xl bg-gradient-to-r from-amber-500 to-amber-600 hover:from-amber-400 hover:to-amber-500 text-stone-950 font-bold text-base shadow-xl shadow-amber-500/25 transition transform hover:-translate-y-0.5 flex items-center justify-center gap-3">
-                        <i class="fa-brands fa-whatsapp text-xl"></i> Confirm & Send Reservation via WhatsApp
-                    </button>
-                    <p class="text-center text-[11px] text-stone-500">
-                        * Direct confirmation available. You can also call us at <a href="tel:0767233595" class="text-amber-400 underline">076 723 3595</a>.
-                    </p>
-                </form>
-            </div>
-        </div>
-    </section>
-
-    <!-- 11. Location, Map & Contact Information -->
-    <section id="contact" class="py-24 bg-stone-900 relative">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
-                <!-- Contact Info Details -->
-                <div class="space-y-8">
-                    <div>
-                        <span class="text-amber-400 text-xs uppercase font-bold tracking-widest block mb-2">Get in Touch</span>
-                        <h2 class="font-serif text-3xl sm:text-5xl font-bold text-white mb-4">Visit Us in Maharagama</h2>
-                        <p class="text-stone-300 text-sm sm:text-base">
-                            Conveniently located along High Level Road in Maharagama, easily accessible from Kottawa, Pannipitiya, and Nugegoda.
-                        </p>
-                    </div>
-
-                    <div class="space-y-5">
-                        <div class="flex items-start gap-4 p-4 rounded-2xl bg-stone-950 border border-stone-800">
-                            <div class="w-12 h-12 rounded-xl bg-amber-500/10 text-amber-400 flex items-center justify-center text-xl flex-shrink-0">
-                                <i class="fa-solid fa-location-dot"></i>
-                            </div>
-                            <div>
-                                <h4 class="text-sm font-bold text-white">Restaurant Address</h4>
-                                <p class="text-xs sm:text-sm text-stone-400 mt-1">J'Fans Family Restaurant, High Level Road, Maharagama, Western Province, Sri Lanka.</p>
+                                <p class="text-xs text-slate-400 font-medium">Instant WhatsApp Confirmation</p>
+                                <p class="text-white font-bold text-sm">Direct ticket generation</p>
                             </div>
                         </div>
 
-                        <div class="flex items-start gap-4 p-4 rounded-2xl bg-stone-950 border border-stone-800">
-                            <div class="w-12 h-12 rounded-xl bg-amber-500/10 text-amber-400 flex items-center justify-center text-xl flex-shrink-0">
-                                <i class="fa-solid fa-phone"></i>
-                            </div>
-                            <div>
-                                <h4 class="text-sm font-bold text-white">Phone & Hotline</h4>
-                                <p class="text-xs sm:text-sm text-stone-400 mt-1">
-                                    <a href="tel:0767233595" class="text-amber-400 font-bold hover:underline">076 723 3595</a> (Dine-in Reservations & Takeaway Orders)
-                                </p>
-                            </div>
-                        </div>
-
-                        <div class="flex items-start gap-4 p-4 rounded-2xl bg-stone-950 border border-stone-800">
-                            <div class="w-12 h-12 rounded-xl bg-amber-500/10 text-amber-400 flex items-center justify-center text-xl flex-shrink-0">
+                        <div class="flex items-center gap-4 bg-brand-card/50 p-4 rounded-xl border border-slate-800">
+                            <div class="w-10 h-10 rounded-lg bg-amber-500/10 text-brand-gold flex items-center justify-center text-lg">
                                 <i class="fa-solid fa-envelope"></i>
                             </div>
                             <div>
-                                <h4 class="text-sm font-bold text-white">Official Email</h4>
-                                <p class="text-xs sm:text-sm text-stone-400 mt-1">
-                                    <a href="mailto:resturent@Sd.lk" class="text-amber-400 font-semibold hover:underline">resturent@Sd.lk</a>
-                                </p>
-                            </div>
-                        </div>
-
-                        <div class="flex items-start gap-4 p-4 rounded-2xl bg-stone-950 border border-stone-800">
-                            <div class="w-12 h-12 rounded-xl bg-amber-500/10 text-amber-400 flex items-center justify-center text-xl flex-shrink-0">
-                                <i class="fa-regular fa-clock"></i>
-                            </div>
-                            <div>
-                                <h4 class="text-sm font-bold text-white">Opening Hours</h4>
-                                <p class="text-xs sm:text-sm text-stone-400 mt-1">Monday – Sunday: 10:30 AM – 11:00 PM (Kitchen closes at 10:30 PM)</p>
+                                <p class="text-xs text-slate-400 font-medium">Official Inquiry Email</p>
+                                <p class="text-white font-bold text-sm">resturent@Sd.lk</p>
                             </div>
                         </div>
                     </div>
                 </div>
 
-                <!-- Google Map Container -->
-                <div class="rounded-3xl overflow-hidden border border-stone-800 shadow-2xl h-[450px] relative bg-stone-950 flex items-center justify-center">
-                    <iframe 
-                        title="J'Fans Family Restaurant Maharagama Location"
-                        class="w-full h-full grayscale-[25%] contrast-125"
-                        src="https://maps.google.com/maps?q=Maharagama%2C%20Sri%20Lanka&t=&z=14&ie=UTF8&iwloc=&output=embed" 
-                        frameborder="0" 
-                        scrolling="no" 
-                        marginheight="0" 
-                        marginwidth="0">
-                    </iframe>
-                    <div class="absolute bottom-4 left-4 right-4 bg-stone-950/90 backdrop-blur-md p-4 rounded-xl border border-stone-800 text-xs flex justify-between items-center">
-                        <span class="text-stone-300"><i class="fa-solid fa-map-pin text-amber-400 mr-1"></i> Located in Maharagama</span>
-                        <a href="https://maps.google.com/?q=Maharagama+Sri+Lanka" target="_blank" class="px-3 py-1.5 rounded-lg bg-amber-500 text-stone-950 font-bold hover:bg-amber-400 transition">
-                            Get Directions
-                        </a>
+                <!-- Right Form -->
+                <div class="lg:col-span-7">
+                    <div class="bg-brand-card border border-slate-700/80 rounded-3xl p-6 sm:p-10 shadow-2xl relative">
+                        <h3 class="text-2xl font-serif font-bold text-white mb-2">Online Table Reservation</h3>
+                        <p class="text-slate-400 text-xs sm:text-sm mb-6">Fill in the details below to submit your reservation.</p>
+
+                        <form id="reservation-form" onsubmit="handleReservation(event)" class="space-y-4">
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                <div>
+                                    <label class="block text-xs font-semibold text-slate-300 uppercase tracking-wider mb-1.5">Your Full Name *</label>
+                                    <input type="text" id="res-name" required placeholder="Your Name" class="w-full bg-slate-900/90 border border-slate-700 rounded-xl px-4 py-3 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-brand-gold transition">
+                                </div>
+                                <div>
+                                    <label class="block text-xs font-semibold text-slate-300 uppercase tracking-wider mb-1.5">Contact Number *</label>
+                                    <input type="tel" id="res-phone" required placeholder="076 723 3595" class="w-full bg-slate-900/90 border border-slate-700 rounded-xl px-4 py-3 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-brand-gold transition">
+                                </div>
+                            </div>
+
+                            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                                <div>
+                                    <label class="block text-xs font-semibold text-slate-300 uppercase tracking-wider mb-1.5">Guests Count *</label>
+                                    <select id="res-guests" class="w-full bg-slate-900/90 border border-slate-700 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-brand-gold transition">
+                                        <option value="2 Guests">2 Guests (Couple)</option>
+                                        <option value="4 Guests" selected>4 Guests (Family)</option>
+                                        <option value="6 Guests">6 Guests</option>
+                                        <option value="8+ Guests">8+ Large Family</option>
+                                        <option value="15+ Party">15+ Party / Event</option>
+                                    </select>
+                                </div>
+                                <div>
+                                    <label class="block text-xs font-semibold text-slate-300 uppercase tracking-wider mb-1.5">Date *</label>
+                                    <input type="date" id="res-date" required class="w-full bg-slate-900/90 border border-slate-700 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-brand-gold transition">
+                                </div>
+                                <div>
+                                    <label class="block text-xs font-semibold text-slate-300 uppercase tracking-wider mb-1.5">Time Slot *</label>
+                                    <select id="res-time" class="w-full bg-slate-900/90 border border-slate-700 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-brand-gold transition">
+                                        <option value="12:00 PM - Lunch">12:00 PM (Lunch)</option>
+                                        <option value="01:30 PM - Lunch">01:30 PM (Lunch)</option>
+                                        <option value="06:30 PM - Early Dinner">06:30 PM (Dinner)</option>
+                                        <option value="07:30 PM - Prime Dinner" selected>07:30 PM (Dinner)</option>
+                                        <option value="08:30 PM - Late Dinner">08:30 PM (Dinner)</option>
+                                        <option value="09:30 PM - Late Dinner">09:30 PM (Dinner)</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div>
+                                <label class="block text-xs font-semibold text-slate-300 uppercase tracking-wider mb-1.5">Special Requests / Seating Preference</label>
+                                <textarea id="res-notes" rows="2" placeholder="e.g. Birthday celebration, Quiet corner table, Baby chair..." class="w-full bg-slate-900/90 border border-slate-700 rounded-xl px-4 py-3 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-brand-gold transition"></textarea>
+                            </div>
+
+                            <div class="pt-2">
+                                <button type="submit" class="w-full bg-gradient-to-r from-brand-amber to-brand-gold hover:from-amber-600 hover:to-amber-500 text-slate-950 font-extrabold py-4 rounded-xl text-sm uppercase tracking-wider shadow-lg hover:shadow-brand-gold/30 transition transform hover:-translate-y-0.5 flex items-center justify-center gap-2">
+                                    <i class="fa-solid fa-check-circle"></i> Confirm Reservation via WhatsApp
+                                </button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Photo Gallery -->
+    <section id="gallery" class="py-24 bg-brand-darker border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto space-y-4 mb-14">
+                <div class="inline-block px-3.5 py-1 rounded-full bg-amber-500/10 text-brand-gold border border-brand-gold/30 text-xs font-semibold uppercase tracking-wider">
+                    Visual Experience
+                </div>
+                <h2 class="text-3xl sm:text-4xl lg:text-5xl font-serif font-bold text-white">
+                    Moments at <span class="gold-gradient-text">J'Fans</span>
+                </h2>
+                <p class="text-slate-400 text-sm sm:text-base">
+                    Take a glimpse into our vibrant atmosphere, freshly plated dishes, and dining experiences.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                <div class="relative group rounded-2xl overflow-hidden h-64 border border-slate-800">
+                    <img src="https://images.unsplash.com/photo-1514933651103-005eec06c04b?q=80&w=600&auto=format&fit=crop" alt="Restaurant Interior" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                </div>
+                <div class="relative group rounded-2xl overflow-hidden h-64 border border-slate-800">
+                    <img src="https://images.unsplash.com/photo-1541544741938-0af808871cc0?q=80&w=600&auto=format&fit=crop" alt="Wok Cooking" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                </div>
+                <div class="relative group rounded-2xl overflow-hidden h-64 border border-slate-800">
+                    <img src="https://images.unsplash.com/photo-1579871494447-9811cf80d66c?q=80&w=600&auto=format&fit=crop" alt="Fresh Seafood" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                </div>
+                <div class="relative group rounded-2xl overflow-hidden h-64 border border-slate-800">
+                    <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?q=80&w=600&auto=format&fit=crop" alt="Family Dinner" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section id="reviews" class="py-24 bg-brand-dark border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto space-y-4 mb-14">
+                <div class="inline-block px-3.5 py-1 rounded-full bg-amber-500/10 text-brand-gold border border-brand-gold/30 text-xs font-semibold uppercase tracking-wider">
+                    Customer Love
+                </div>
+                <h2 class="text-3xl sm:text-4xl lg:text-5xl font-serif font-bold text-white">
+                    What Our <span class="gold-gradient-text">Guests Say</span>
+                </h2>
+                <p class="text-slate-400 text-sm sm:text-base">
+                    Read genuine feedback from families and food lovers in Maharagama.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-brand-card p-8 rounded-3xl border border-slate-800 flex flex-col justify-between space-y-6">
+                    <div class="space-y-4">
+                        <div class="flex text-brand-gold text-sm gap-1">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="text-slate-300 text-sm italic leading-relaxed">
+                            "Hands down the best Cheese Kottu and Mixed Fried Rice in Maharagama! The food was served hot, portions were generous, and the staff was courteous."
+                        </p>
+                    </div>
+                    <div class="flex items-center gap-3 pt-4 border-t border-slate-700/60">
+                        <div class="w-10 h-10 rounded-full bg-brand-gold text-slate-950 font-bold flex items-center justify-center">N</div>
+                        <div>
+                            <h4 class="text-white font-bold text-sm">Nuwan Perera</h4>
+                            <p class="text-slate-400 text-xs">Maharagama Local Guide</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-brand-card p-8 rounded-3xl border border-slate-800 flex flex-col justify-between space-y-6">
+                    <div class="space-y-4">
+                        <div class="flex text-brand-gold text-sm gap-1">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="text-slate-300 text-sm italic leading-relaxed">
+                            "The Grand Family BBQ Platter is exceptional value for money! Fresh meat, smoky charcoal flavor, and delicious sauces. J'Fans is our weekend spot."
+                        </p>
+                    </div>
+                    <div class="flex items-center gap-3 pt-4 border-t border-slate-700/60">
+                        <div class="w-10 h-10 rounded-full bg-amber-500 text-slate-950 font-bold flex items-center justify-center">D</div>
+                        <div>
+                            <h4 class="text-white font-bold text-sm">Dilini Wickramasinghe</h4>
+                            <p class="text-slate-400 text-xs">Kottawa Resident</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-brand-card p-8 rounded-3xl border border-slate-800 flex flex-col justify-between space-y-6">
+                    <div class="space-y-4">
+                        <div class="flex text-brand-gold text-sm gap-1">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="text-slate-300 text-sm italic leading-relaxed">
+                            "Ordered takeaway over WhatsApp and it was ready right on time. Packed securely and tasted delicious. Highly recommended!"
+                        </p>
+                    </div>
+                    <div class="flex items-center gap-3 pt-4 border-t border-slate-700/60">
+                        <div class="w-10 h-10 rounded-full bg-emerald-500 text-slate-950 font-bold flex items-center justify-center">K</div>
+                        <div>
+                            <h4 class="text-white font-bold text-sm">Kasun Jayawardena</h4>
+                            <p class="text-slate-400 text-xs">Pannipitiya</p>
+                        </div>
                     </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- 12. Footer -->
-    <footer class="bg-stone-950 border-t border-stone-800 text-stone-400 py-16 text-xs sm:text-sm">
+    <!-- Location, Hours & Contact Details -->
+    <section id="contact" class="py-24 bg-brand-dark border-t border-slate-800 relative">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="grid grid-cols-1 md:grid-cols-4 gap-10 mb-12">
-                <!-- Brand Column -->
-                <div class="space-y-4 md:col-span-1">
+            <div class="text-center max-w-3xl mx-auto space-y-4 mb-14">
+                <div class="inline-block px-3.5 py-1 rounded-full bg-amber-500/10 text-brand-gold border border-brand-gold/30 text-xs font-semibold uppercase tracking-wider">
+                    Find & Contact Us
+                </div>
+                <h2 class="text-3xl sm:text-4xl lg:text-5xl font-serif font-bold text-white">
+                    Visit Us in <span class="gold-gradient-text">Maharagama</span>
+                </h2>
+                <p class="text-slate-400 text-sm sm:text-base">
+                    Conveniently located in the heart of Maharagama. Drop by for a meal or reach out directly.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
+                <!-- Info Cards -->
+                <div class="lg:col-span-5 space-y-4 flex flex-col justify-between">
+                    <div class="bg-brand-card p-6 rounded-2xl border border-slate-800 flex items-start gap-4">
+                        <div class="w-12 h-12 rounded-xl bg-brand-gold/10 text-brand-gold flex items-center justify-center text-xl flex-shrink-0">
+                            <i class="fa-solid fa-location-dot"></i>
+                        </div>
+                        <div>
+                            <h4 class="text-white font-bold text-base mb-1">Our Location</h4>
+                            <p class="text-slate-300 text-sm font-medium">J'Fans Family Restaurant</p>
+                            <p class="text-slate-400 text-xs mt-0.5">High Level Road corridor, Maharagama, Sri Lanka</p>
+                        </div>
+                    </div>
+
+                    <div class="bg-brand-card p-6 rounded-2xl border border-slate-800 flex items-start gap-4">
+                        <div class="w-12 h-12 rounded-xl bg-brand-gold/10 text-brand-gold flex items-center justify-center text-xl flex-shrink-0">
+                            <i class="fa-solid fa-phone-flip"></i>
+                        </div>
+                        <div class="space-y-1">
+                            <h4 class="text-white font-bold text-base">Contact Numbers</h4>
+                            <p class="text-slate-300 text-sm">
+                                Primary: <a href="tel:0767233595" class="text-brand-gold hover:underline font-semibold">076 723 3595</a>
+                            </p>
+                            <p class="text-slate-300 text-sm">
+                                Secondary: <a href="tel:0740977982" class="text-brand-gold hover:underline font-semibold">074 097 7982</a>
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="bg-brand-card p-6 rounded-2xl border border-slate-800 flex items-start gap-4">
+                        <div class="w-12 h-12 rounded-xl bg-brand-gold/10 text-brand-gold flex items-center justify-center text-xl flex-shrink-0">
+                            <i class="fa-solid fa-envelope-open-text"></i>
+                        </div>
+                        <div>
+                            <h4 class="text-white font-bold text-base mb-1">Email Address</h4>
+                            <a href="mailto:resturent@Sd.lk" class="text-slate-300 hover:text-brand-gold text-sm font-medium transition">
+                                resturent@Sd.lk
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="bg-brand-card p-6 rounded-2xl border border-slate-800 flex items-start gap-4">
+                        <div class="w-12 h-12 rounded-xl bg-brand-gold/10 text-brand-gold flex items-center justify-center text-xl flex-shrink-0">
+                            <i class="fa-solid fa-clock"></i>
+                        </div>
+                        <div>
+                            <h4 class="text-white font-bold text-base mb-1">Opening Hours</h4>
+                            <p class="text-slate-300 text-sm">Monday – Sunday: <span class="text-brand-gold font-semibold">10:30 AM – 11:00 PM</span></p>
+                            <p class="text-slate-400 text-xs mt-0.5">Open on all holidays & weekends</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Map Frame -->
+                <div class="lg:col-span-7 bg-brand-card rounded-3xl p-3 border border-slate-800 overflow-hidden shadow-2xl h-[420px] lg:h-auto">
+                    <iframe 
+                        title="Maharagama Location Map"
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15844.757367807753!2d79.91893325000001!3d6.8485233!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ae25a62f5205469%3A0xb35a0cf0754877fa!2sMaharagama!5e0!3m2!1sen!2slk!4v1710000000000!5m2!1sen!2slk" 
+                        width="100%" 
+                        height="100%" 
+                        style="border:0; border-radius: 1.25rem; filter: grayscale(25%) contrast(110%);" 
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-brand-darker border-t border-slate-800/80 pt-16 pb-12 text-slate-400 text-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 pb-12 border-b border-slate-800">
+                <div class="space-y-4">
                     <div class="flex items-center gap-3">
-                        <div class="w-10 h-10 rounded-full bg-amber-500 flex items-center justify-center text-stone-950 font-bold text-lg">
+                        <div class="w-10 h-10 rounded-full bg-brand-gold text-slate-950 flex items-center justify-center font-bold">
                             <i class="fa-solid fa-utensils"></i>
                         </div>
-                        <span class="font-serif text-xl font-bold text-white">J'Fans <span class="text-amber-400">Family</span></span>
+                        <div>
+                            <span class="font-display text-lg font-bold text-white block">J'FANS</span>
+                            <span class="text-[9px] tracking-widest text-brand-gold uppercase block -mt-1">Family Restaurant</span>
+                        </div>
                     </div>
-                    <p class="text-stone-400 text-xs leading-relaxed">
-                        Family dining restaurant in Maharagama serving authentic Sri Lankan dishes, Chinese specialties, and Western platters.
+                    <p class="text-xs text-slate-400 leading-relaxed">
+                        Maharagama's trusted destination for heartwarming family meals, authentic Sri Lankan dishes, and sizzling grills.
                     </p>
-                    <div class="flex items-center gap-3 text-stone-300">
-                        <a href="#" class="w-8 h-8 rounded-full bg-stone-900 hover:bg-amber-500 hover:text-stone-950 flex items-center justify-center transition"><i class="fa-brands fa-facebook-f"></i></a>
-                        <a href="#" class="w-8 h-8 rounded-full bg-stone-900 hover:bg-amber-500 hover:text-stone-950 flex items-center justify-center transition"><i class="fa-brands fa-instagram"></i></a>
-                        <a href="#" class="w-8 h-8 rounded-full bg-stone-900 hover:bg-amber-500 hover:text-stone-950 flex items-center justify-center transition"><i class="fa-brands fa-tiktok"></i></a>
-                        <a href="https://wa.me/94767233595" target="_blank" class="w-8 h-8 rounded-full bg-stone-900 hover:bg-emerald-500 hover:text-white flex items-center justify-center transition"><i class="fa-brands fa-whatsapp"></i></a>
-                    </div>
                 </div>
 
-                <!-- Quick Navigation -->
                 <div>
-                    <h4 class="text-white font-bold uppercase text-xs tracking-wider mb-4">Quick Links</h4>
-                    <ul class="space-y-2.5 text-xs">
-                        <li><a href="#home" class="hover:text-amber-400 transition">Home</a></li>
-                        <li><a href="#about" class="hover:text-amber-400 transition">About Our Restaurant</a></li>
-                        <li><a href="#menu" class="hover:text-amber-400 transition">Signature Food Menu</a></li>
-                        <li><a href="#offers" class="hover:text-amber-400 transition">Family Deals & Offers</a></li>
-                        <li><a href="#reservation" class="hover:text-amber-400 transition">Table Reservations</a></li>
-                        <li><a href="#contact" class="hover:text-amber-400 transition">Contact & Location</a></li>
+                    <h4 class="text-white font-bold text-sm uppercase tracking-wider mb-4 border-l-2 border-brand-gold pl-2">Quick Navigation</h4>
+                    <ul class="space-y-2 text-xs">
+                        <li><a href="#home" class="hover:text-brand-gold transition">Home</a></li>
+                        <li><a href="#about" class="hover:text-brand-gold transition">About Us</a></li>
+                        <li><a href="#menu" class="hover:text-brand-gold transition">Digital Menu</a></li>
+                        <li><a href="#specials" class="hover:text-brand-gold transition">Chef Specials</a></li>
+                        <li><a href="#reservation" class="hover:text-brand-gold transition">Table Reservation</a></li>
+                        <li><a href="#contact" class="hover:text-brand-gold transition">Contact & Location</a></li>
                     </ul>
                 </div>
 
-                <!-- Popular Cuisines -->
                 <div>
-                    <h4 class="text-white font-bold uppercase text-xs tracking-wider mb-4">Menu Highlights</h4>
-                    <ul class="space-y-2.5 text-xs">
-                        <li><a href="#menu" class="hover:text-amber-400 transition">Melted Cheese Kottu</a></li>
-                        <li><a href="#menu" class="hover:text-amber-400 transition">Special Mixed Fried Rice</a></li>
-                        <li><a href="#menu" class="hover:text-amber-400 transition">Hot Butter Cuttlefish</a></li>
-                        <li><a href="#menu" class="hover:text-amber-400 transition">Royal Basmati Biryani</a></li>
-                        <li><a href="#menu" class="hover:text-amber-400 transition">Mega Family Platter</a></li>
-                        <li><a href="#menu" class="hover:text-amber-400 transition">Tropical Passion Mojito</a></li>
+                    <h4 class="text-white font-bold text-sm uppercase tracking-wider mb-4 border-l-2 border-brand-gold pl-2">Popular Dishes</h4>
+                    <ul class="space-y-2 text-xs">
+                        <li><span class="text-slate-300">Roast Chicken Cheese Kottu</span></li>
+                        <li><span class="text-slate-300">Hot Butter Cuttlefish (HBC)</span></li>
+                        <li><span class="text-slate-300">Special Mixed Fried Rice</span></li>
+                        <li><span class="text-slate-300">Grand Family BBQ Platter</span></li>
+                        <li><span class="text-slate-300">Claypot Dum Biryani</span></li>
                     </ul>
                 </div>
 
-                <!-- Contact Details -->
-                <div>
-                    <h4 class="text-white font-bold uppercase text-xs tracking-wider mb-4">Direct Contact</h4>
-                    <ul class="space-y-2.5 text-xs">
-                        <li class="flex items-center gap-2"><i class="fa-solid fa-phone text-amber-400"></i> 076 723 3595</li>
-                        <li class="flex items-center gap-2"><i class="fa-solid fa-envelope text-amber-400"></i> resturent@Sd.lk</li>
-                        <li class="flex items-center gap-2"><i class="fa-solid fa-location-dot text-amber-400"></i> Maharagama, Sri Lanka</li>
-                    </ul>
-                    <div class="mt-4 pt-4 border-t border-stone-800">
-                        <p class="text-[11px] text-stone-400 mb-2">Inquire about promotions & party bookings:</p>
-                        <a href="https://wa.me/94767233595?text=Hello%20J'Fans%20Restaurant,%20I'd%20like%20to%20receive%20special%20promotions" target="_blank" class="inline-flex items-center gap-2 text-xs font-bold text-amber-400 hover:text-amber-300">
-                            Chat on WhatsApp <i class="fa-solid fa-arrow-right"></i>
-                        </a>
-                    </div>
+                <div class="space-y-3">
+                    <h4 class="text-white font-bold text-sm uppercase tracking-wider mb-4 border-l-2 border-brand-gold pl-2">Contact Details</h4>
+                    <p class="text-xs text-slate-300 flex items-center gap-2">
+                        <i class="fa-solid fa-location-dot text-brand-gold"></i> Maharagama, Western Province
+                    </p>
+                    <p class="text-xs text-slate-300 flex items-center gap-2">
+                        <i class="fa-solid fa-phone text-brand-gold"></i> 076 723 3595 / 074 097 7982
+                    </p>
+                    <p class="text-xs text-slate-300 flex items-center gap-2">
+                        <i class="fa-solid fa-envelope text-brand-gold"></i> resturent@Sd.lk
+                    </p>
                 </div>
             </div>
 
-            <div class="pt-8 border-t border-stone-900 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-stone-500">
-                <p>© 2026 J'Fans Family Restaurant. All rights reserved.</p>
-                <p>Designed for Family Dining in Maharagama.</p>
+            <div class="pt-8 flex flex-col sm:flex-row justify-between items-center text-xs text-slate-500 gap-3 text-center sm:text-left">
+                <p>&copy; 2026 J'Fans Family Restaurant. All rights reserved.</p>
+                <p>Maharagama, Sri Lanka</p>
             </div>
         </div>
     </footer>
 
-    <!-- Floating WhatsApp Action Button -->
-    <a href="https://wa.me/94767233595?text=Hello%20J'Fans%20Family%20Restaurant,%20I%20would%20like%20to%20order%20food/reserve%20a%20table." target="_blank" class="fixed bottom-6 right-6 z-50 bg-emerald-500 hover:bg-emerald-400 text-white w-14 h-14 rounded-full flex items-center justify-center shadow-2xl hover:scale-110 transition duration-300 group" aria-label="Chat on WhatsApp">
-        <i class="fa-brands fa-whatsapp text-3xl"></i>
-        <span class="absolute right-16 bg-stone-900 text-white text-xs font-semibold px-3 py-1.5 rounded-lg border border-stone-700 shadow-md whitespace-nowrap opacity-0 group-hover:opacity-100 transition duration-200 pointer-events-none">
-            Chat on WhatsApp
-        </span>
-    </a>
+    <!-- Floating Action Buttons -->
+    <div class="fixed bottom-6 right-6 z-50 flex flex-col gap-3">
+        <a href="tel:0767233595" class="w-12 h-12 sm:w-14 sm:h-14 rounded-full bg-brand-gold hover:bg-amber-400 text-slate-950 flex items-center justify-center text-xl shadow-2xl hover:scale-110 transition duration-300" title="Call Restaurant">
+            <i class="fa-solid fa-phone"></i>
+        </a>
+        <a href="https://wa.me/94740977982?text=Hello%20J'Fans%20Family%20Restaurant,%20I%20would%20like%20to%20place%20an%20order/inquiry" target="_blank" class="w-12 h-12 sm:w-14 sm:h-14 rounded-full bg-emerald-500 hover:bg-emerald-400 text-white flex items-center justify-center text-2xl shadow-2xl hover:scale-110 transition duration-300 animate-bounce" title="Chat on WhatsApp">
+            <i class="fa-brands fa-whatsapp"></i>
+        </a>
+    </div>
 
-    <!-- Interactive JavaScript -->
+    <!-- Scripts -->
     <script>
-        // 1. Mobile Menu Toggle
-        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
-        const mobileMenu = document.getElementById('mobileMenu');
+        // Mobile Menu
+        const menuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const menuIcon = document.getElementById('menu-icon');
         const mobileLinks = document.querySelectorAll('.mobile-link');
 
-        mobileMenuBtn.addEventListener('click', () => {
+        menuBtn.addEventListener('click', () => {
             mobileMenu.classList.toggle('hidden');
+            if (mobileMenu.classList.contains('hidden')) {
+                menuIcon.classList.remove('fa-xmark');
+                menuIcon.classList.add('fa-bars-staggered');
+            } else {
+                menuIcon.classList.remove('fa-bars-staggered');
+                menuIcon.classList.add('fa-xmark');
+            }
         });
 
         mobileLinks.forEach(link => {
             link.addEventListener('click', () => {
                 mobileMenu.classList.add('hidden');
+                menuIcon.classList.remove('fa-xmark');
+                menuIcon.classList.add('fa-bars-staggered');
             });
         });
 
-        // 2. Menu Category Filtering Tabs
-        const menuTabBtns = document.querySelectorAll('.menu-tab-btn');
-        const menuItems = document.querySelectorAll('.menu-item');
+        // Menu Filter
+        function filterMenu(category) {
+            const items = document.querySelectorAll('.menu-item');
+            const buttons = document.querySelectorAll('#menu-tabs .tab-btn');
 
-        menuTabBtns.forEach(btn => {
-            btn.addEventListener('click', () => {
-                menuTabBtns.forEach(b => {
-                    b.classList.remove('bg-amber-500', 'text-stone-950', 'active');
-                    b.classList.add('bg-stone-900', 'text-stone-300');
-                });
-                btn.classList.remove('bg-stone-900', 'text-stone-300');
-                btn.classList.add('bg-amber-500', 'text-stone-950', 'active');
-
-                const targetCategory = btn.getAttribute('data-category');
-
-                menuItems.forEach(item => {
-                    if (targetCategory === 'all' || item.getAttribute('data-category') === targetCategory) {
-                        item.classList.remove('hidden');
-                    } else {
-                        item.classList.add('hidden');
-                    }
-                });
+            buttons.forEach(btn => {
+                btn.classList.remove('bg-brand-gold', 'text-slate-950', 'shadow-md');
+                btn.classList.add('subtle-glass', 'text-slate-300');
             });
+
+            event.currentTarget.classList.add('bg-brand-gold', 'text-slate-950', 'shadow-md');
+            event.currentTarget.classList.remove('subtle-glass', 'text-slate-300');
+
+            items.forEach(item => {
+                if (category === 'all' || item.classList.contains(category)) {
+                    item.style.display = 'flex';
+                } else {
+                    item.style.display = 'none';
+                }
+            });
+        }
+
+        // Reservation Form
+        function handleReservation(event) {
+            event.preventDefault();
+            const name = document.getElementById('res-name').value;
+            const phone = document.getElementById('res-phone').value;
+            const guests = document.getElementById('res-guests').value;
+            const date = document.getElementById('res-date').value;
+            const time = document.getElementById('res-time').value;
+            const notes = document.getElementById('res-notes').value || 'None';
+
+            const message = `*TABLE RESERVATION - J'FANS FAMILY RESTAURANT*%0A` +
+                            `----------------------------------%0A` +
+                            `👤 *Name:* ${encodeURIComponent(name)}%0A` +
+                            `📞 *Phone:* ${encodeURIComponent(phone)}%0A` +
+                            `👥 *Guests:* ${encodeURIComponent(guests)}%0A` +
+                            `📅 *Date:* ${encodeURIComponent(date)}%0A` +
+                            `⏰ *Time Slot:* ${encodeURIComponent(time)}%0A` +
+                            `📝 *Special Requests:* ${encodeURIComponent(notes)}%0A` +
+                            `----------------------------------%0A` +
+                            `Please confirm my reservation. Thank you!`;
+
+            window.open(`https://wa.me/94740977982?text=${message}`, '_blank');
+        }
+
+        // Default Date
+        document.addEventListener('DOMContentLoaded', () => {
+            const today = new Date().toISOString().split('T')[0];
+            const dateInput = document.getElementById('res-date');
+            if (dateInput) {
+                dateInput.min = today;
+                dateInput.value = today;
+            }
         });
-
-        // 3. Table Reservation WhatsApp Handler
-        const bookingForm = document.getElementById('bookingForm');
-        bookingForm.addEventListener('submit', (e) => {
-            e.preventDefault();
-            const name = document.getElementById('custName').value.trim();
-            const phone = document.getElementById('custPhone').value.trim();
-            const date = document.getElementById('bookDate').value;
-            const time = document.getElementById('bookTime').value;
-            const guests = document.getElementById('guestCount').value;
-            const preference = document.getElementById('seatingPref').value;
-            const notes = document.getElementById('specialNotes').value.trim();
-
-            const message = `Hello J'Fans Family Restaurant! 🍽️%0A%0AI would like to reserve a table with the following details:%0A- *Name:* ${encodeURIComponent(name)}%0A- *Phone:* ${encodeURIComponent(phone)}%0A- *Date:* ${encodeURIComponent(date)}%0A- *Time:* ${encodeURIComponent(time)}%0A- *Guests:* ${encodeURIComponent(guests)}%0A- *Seating Preference:* ${encodeURIComponent(preference)}${notes ? `%0A- *Notes/Requests:* ${encodeURIComponent(notes)}` : ''}%0A%0APlease confirm our booking. Thank you!`;
-
-            window.open(`https://wa.me/94767233595?text=${message}`, '_blank');
-        });
-
-        // Set default date picker to today
-        const today = new Date().toISOString().split('T')[0];
-        document.getElementById('bookDate').value = today;
     </script>
 </body>
 </html>
